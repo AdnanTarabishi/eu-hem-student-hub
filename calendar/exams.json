@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-02T08:59:09.879Z",
+  "verifiedAt": "2026-12-03T11:33:13.904Z",
   "records": [
     {
       "codes": [
@@ -923,7 +923,7 @@
       "codes": [
         "B5429"
       ],
-      "dateKey": "2027-02-02",
+      "dateKey": "2027-02-03",
       "time": "09:00",
       "names": [
         "Economics Of Risky Health Behaviours"
@@ -933,8 +933,8 @@
       ],
       "type": "Written",
       "place": "LABORATORIO 3 (from Via Zamboni, 34)",
-      "registrationOpens": "2027-01-18",
-      "registrationCloses": "2027-01-29",
+      "registrationOpens": "2027-01-19",
+      "registrationCloses": "2027-01-30",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -944,7 +944,7 @@
       "codes": [
         "70138"
       ],
-      "dateKey": "2027-02-02",
+      "dateKey": "2027-02-03",
       "time": "09:00",
       "names": [
         "Lifestyles And Health Outcomes"
@@ -954,8 +954,8 @@
       ],
       "type": "Written",
       "place": "LABORATORIO 3 (from Via Zamboni, 34)",
-      "registrationOpens": "2027-01-18",
-      "registrationCloses": "2027-01-29",
+      "registrationOpens": "2027-01-19",
+      "registrationCloses": "2027-01-30",
       "duration": "",
       "notes": "",
       "endTime": "",
