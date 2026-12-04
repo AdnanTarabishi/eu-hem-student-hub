@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-04T07:54:06.751Z",
+  "verifiedAt": "2026-12-04T16:58:36.811Z",
   "records": [
     {
       "codes": [
@@ -377,6 +377,69 @@
       "notes": "lab G e lab T. v. Ranzani 1",
       "endTime": "",
       "assessmentCode": "87427"
+    },
+    {
+      "codes": [
+        "79516"
+      ],
+      "dateKey": "2026-12-22",
+      "time": "09:00",
+      "names": [
+        "Health Promotion And Policies (I.C.)"
+      ],
+      "teachers": [
+        "Mazzocchi Mario"
+      ],
+      "type": "Written",
+      "place": "Aula Tibiletti, via Zamboni 38",
+      "registrationOpens": "2026-12-07",
+      "registrationCloses": "2026-12-20",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "79516"
+    },
+    {
+      "codes": [
+        "96562"
+      ],
+      "dateKey": "2026-12-22",
+      "time": "09:00",
+      "names": [
+        "Planning And Evaluation Of Health Policy"
+      ],
+      "teachers": [
+        "Mazzocchi Mario"
+      ],
+      "type": "Written",
+      "place": "Aula Tibiletti, via Zamboni 38",
+      "registrationOpens": "2026-12-07",
+      "registrationCloses": "2026-12-20",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "96562"
+    },
+    {
+      "codes": [
+        "70139"
+      ],
+      "dateKey": "2026-12-22",
+      "time": "09:00",
+      "names": [
+        "Planning And Evaluation Of Health Promotion Programs"
+      ],
+      "teachers": [
+        "Mazzocchi Mario"
+      ],
+      "type": "Written",
+      "place": "Aula Tibiletti, via Zamboni 38",
+      "registrationOpens": "2026-12-07",
+      "registrationCloses": "2026-12-20",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "70139"
     },
     {
       "codes": [
