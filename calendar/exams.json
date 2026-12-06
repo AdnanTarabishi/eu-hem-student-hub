@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-05T23:15:11.592Z",
+  "verifiedAt": "2026-12-06T03:58:11.199Z",
   "records": [
     {
       "codes": [
@@ -1107,6 +1107,48 @@
       "notes": "",
       "endTime": "",
       "assessmentCode": "90078"
+    },
+    {
+      "codes": [
+        "79158"
+      ],
+      "dateKey": "2027-06-03",
+      "time": "10:00",
+      "names": [
+        "Accounting And Management In Healthcare (I.C)"
+      ],
+      "teachers": [
+        "Padovani Emanuele"
+      ],
+      "type": "Written",
+      "place": "LAB INF D (Accesso da Via Zamboni, 34)",
+      "registrationOpens": "2027-05-19",
+      "registrationCloses": "2027-05-30",
+      "duration": "",
+      "notes": "The exam will be administered via the EOL platform. Please be prepared to work with Word and Excel files.",
+      "endTime": "",
+      "assessmentCode": "79158"
+    },
+    {
+      "codes": [
+        "70135"
+      ],
+      "dateKey": "2027-06-03",
+      "time": "10:00",
+      "names": [
+        "Accounting In Healthcare"
+      ],
+      "teachers": [
+        "Padovani Emanuele"
+      ],
+      "type": "Written",
+      "place": "LAB INF D (Accesso da Via Zamboni, 34)",
+      "registrationOpens": "2027-05-19",
+      "registrationCloses": "2027-05-30",
+      "duration": "",
+      "notes": "The exam will be administered via the EOL platform. Please be prepared to work with Word and Excel files.",
+      "endTime": "",
+      "assessmentCode": "70135"
     }
   ]
 }
