@@ -1,8 +1,13 @@
 [
   {"id": "health-systems.study-guide", "title": "Health Systems study guide", "notes": "notes/study-guide.md"},
-  {"id": "health-systems.evolution", "title": "How OECD health systems evolved"},
-  {"id": "health-systems.funding", "title": "Funding models: tax-based, social insurance, voluntary insurance"},
-  {"id": "health-systems.provision", "title": "Models of care provision"},
-  {"id": "health-systems.reforms", "title": "Health care reforms in recent decades"},
-  {"id": "health-systems.politics", "title": "Health policy and politics"}
+  {"id": "health-systems.evolution", "title": "How OECD health systems evolved", "notes": "notes/evolution.md"},
+  {"id": "health-systems.funding", "title": "Financing models and risk pooling", "notes": "notes/funding.md"},
+  {"id": "health-systems.hybrid-funding", "title": "Hybrid funding and insurance incentives", "notes": "notes/hybrid-funding.md"},
+  {"id": "health-systems.coverage", "title": "Expenditure, coverage and access", "notes": "notes/coverage.md"},
+  {"id": "health-systems.provision", "title": "Models of care provision", "notes": "notes/provision.md"},
+  {"id": "health-systems.workforce", "title": "Hospitals, doctors and nurses", "notes": "notes/workforce.md"},
+  {"id": "health-systems.payment", "title": "Provider payment and incentives", "notes": "notes/payment.md"},
+  {"id": "health-systems.patient-choice", "title": "Patient choice and evidence", "notes": "notes/patient-choice.md"},
+  {"id": "health-systems.reforms", "title": "Health care reforms in recent decades", "notes": "notes/reforms.md"},
+  {"id": "health-systems.politics", "title": "Health policy and politics", "notes": "notes/politics.md"}
 ]

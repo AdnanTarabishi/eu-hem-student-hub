@@ -1,0 +1,122 @@
+[
+  {
+    "id": "health-systems.fc.001",
+    "topic": "health-systems.evolution",
+    "front": "How can an earlier health financing decision shape later reform options?",
+    "back": "Earlier choices create organisations, contracts and expectations that take time and money to change. A new national scheme may keep existing insurers to preserve their administration and provider networks."
+  },
+  {
+    "id": "health-systems.fc.002",
+    "topic": "health-systems.evolution",
+    "front": "An insurance system starts using general tax revenue to cover children. What changed?",
+    "back": "The revenue source and eligibility for that group changed. To tell whether insurance and delivery arrangements changed too, check who pools the new funds, who pays providers and who delivers care."
+  },
+  {
+    "id": "health-systems.fc.003",
+    "topic": "health-systems.funding",
+    "front": "How do revenue collection, risk pooling and purchasing differ?",
+    "back": "Collection brings money into the system. Pooling spreads the costs of illness across members. Purchasing uses funds to pay providers for services."
+  },
+  {
+    "id": "health-systems.fc.004",
+    "topic": "health-systems.funding",
+    "front": "A clinic bills each patient the full price when they attend. Who bears the immediate financial risk?",
+    "back": "The patient bears the cost. Paying each bill directly means patients whose care needs rise face larger expenses."
+  },
+  {
+    "id": "health-systems.fc.005",
+    "topic": "health-systems.hybrid-funding",
+    "front": "Public insurance covers a procedure but leaves a co-payment. What kind of voluntary insurance pays the co-payment?",
+    "back": "Complementary insurance fills a gap in the main plan. Duplicate insurance covers a service that is already available through the main scheme and offers another way to get it."
+  },
+  {
+    "id": "health-systems.fc.006",
+    "topic": "health-systems.hybrid-funding",
+    "front": "Why might a system with competing insurers adjust its transfers for enrollee risk?",
+    "back": "It can give plans more funding for patients with greater expected needs. That reduces the incentive to attract only people likely to use less care."
+  },
+  {
+    "id": "health-systems.fc.007",
+    "topic": "health-systems.coverage",
+    "front": "Which dimension of coverage changes when a scheme adds physiotherapy but keeps the same eligibility and patient fees?",
+    "back": "The range of covered services broadens to include physiotherapy."
+  },
+  {
+    "id": "health-systems.fc.008",
+    "topic": "health-systems.coverage",
+    "front": "Everyone in a district can get a publicly funded scan. What would you measure to check whether they can obtain it in practice?",
+    "back": "Compare completed scans among people with similar needs across areas or income groups. Look at waiting times, travel costs and unmet need to identify barriers."
+  },
+  {
+    "id": "health-systems.fc.009",
+    "topic": "health-systems.provision",
+    "front": "How could a tax-funded system use independent healthcare providers?",
+    "back": "A public agency could collect and pool tax revenue, then contract with independent clinics to deliver care. The contract specifies what the clinics provide and how they are paid."
+  },
+  {
+    "id": "health-systems.fc.010",
+    "topic": "health-systems.provision",
+    "front": "What would you measure after requiring a primary care referral for specialist appointments?",
+    "back": "Track referral appropriateness, waiting time from first contact to treatment and delayed or missed care. A lower number of specialist visits has different meanings depending on what happened to patients who needed treatment."
+  },
+  {
+    "id": "health-systems.fc.011",
+    "topic": "health-systems.workforce",
+    "front": "Two towns have the same number of doctors. How can their staffing capacity differ?",
+    "back": "Their doctors may work different hours or serve different population sizes and needs. Compare full-time-equivalent staff per resident, then check their specialties, locations and hours available to patients."
+  },
+  {
+    "id": "health-systems.fc.012",
+    "topic": "health-systems.workforce",
+    "front": "What should a clinic check before shifting routine monitoring visits to trained nurses?",
+    "back": "Check the nurses' scope of practice, training and spare capacity. Define when to escalate to a doctor, then measure access, patient outcomes and workload for both groups."
+  },
+  {
+    "id": "health-systems.fc.013",
+    "topic": "health-systems.payment",
+    "front": "Why does a fixed rate per treated case give a different incentive from paying back a hospital's actual costs?",
+    "back": "Under a fixed rate, a hospital can keep savings from using fewer inputs for a case. Cost reimbursement replaces eligible spending, which weakens that incentive. Check quality and case selection when assessing the fixed rate."
+  },
+  {
+    "id": "health-systems.fc.014",
+    "topic": "health-systems.payment",
+    "front": "What new risk arises when a primary care team moves from payment per visit to a fixed amount per enrolled patient?",
+    "back": "The team receives the same amount for an enrolled patient across visits, so it may schedule too little follow-up. Risk adjustment and monitoring of unmet need can help address the incentive."
+  },
+  {
+    "id": "health-systems.fc.015",
+    "topic": "health-systems.patient-choice",
+    "front": "When could giving patients the right to choose a clinic leave them with little practical choice?",
+    "back": "They may lack transport, reliable quality information or an appointment within a usable time. Check which alternatives patients can realistically reach and book."
+  },
+  {
+    "id": "health-systems.fc.016",
+    "topic": "health-systems.patient-choice",
+    "front": "A clinic attracts more patients after choice expands. What evidence would support a claim that its quality improved?",
+    "back": "Compare an outcome before and after the change with a suitable comparison group. Account for differences in patient needs and other changes that could affect quality. Rising demand alone can also reflect convenience or shorter waits."
+  },
+  {
+    "id": "health-systems.fc.017",
+    "topic": "health-systems.reforms",
+    "front": "Patient waiting times fall after a new appointment rule. Why compare the trend with similar clinics that kept the previous rule?",
+    "back": "Waiting times might have changed across all clinics because of staffing or seasonal demand. A comparison helps estimate what would have happened without the rule if trends were similar beforehand and no other major changes differed."
+  },
+  {
+    "id": "health-systems.fc.018",
+    "topic": "health-systems.reforms",
+    "front": "How would you test whether a shorter waiting-time target improved access across a health system?",
+    "back": "Measure time from referral to completed care, missed appointments and people still waiting. Compare results across services and groups to see whether faster appointments in one place shifted delays elsewhere."
+  },
+  {
+    "id": "health-systems.fc.019",
+    "topic": "health-systems.politics",
+    "front": "A reform has majority public support. Why might it still be difficult to pass?",
+    "back": "Groups that face immediate costs may organise to oppose it. Governing bodies with approval powers may also withhold support. Identify who gains, who pays and who can block the decision."
+  },
+  {
+    "id": "health-systems.fc.020",
+    "topic": "health-systems.politics",
+    "front": "How do adoption and implementation differ when a government promises free primary care?",
+    "back": "Adoption makes the policy official. Implementation requires funding, staff, billing rules and a way to monitor access. Check whether patients can book care and whether clinics have put the rules into practice."
+  }
+]

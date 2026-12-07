@@ -1,0 +1,248 @@
+[
+  {
+    "id": "health-systems.q.001",
+    "topic": "health-systems.evolution",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A public agency continues to collect taxes and cover the same residents, but it begins contracting with independent clinics. Which aspect changed most directly?",
+    "options": [
+      "The main source of healthcare revenue",
+      "The way healthcare services are organised and delivered",
+      "The population legally entitled to healthcare",
+      "The number of pools that share healthcare costs"
+    ],
+    "answer": "B",
+    "explanation": "The agency changed who delivers care and how it arranges those services. Revenue, entitlement and pooling can each change independently of delivery."
+  },
+  {
+    "id": "health-systems.q.002",
+    "topic": "health-systems.evolution",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "A country wants to replace several occupational insurance funds with one national pool. Explain one advantage of the change and one reason it might happen gradually.",
+    "answer": "A single pool could spread the cost of expensive care across more workers and reduce differences between occupational groups. Existing funds may have separate contracts, records and benefits. Moving groups in stages would give the national agency time to transfer records and align benefits while keeping claims payable.",
+    "explanation": "A strong answer links the larger pool to a concrete benefit and names an existing institutional arrangement that affects the pace of change."
+  },
+  {
+    "id": "health-systems.q.003",
+    "topic": "health-systems.funding",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "A health system can collect revenue through payroll contributions and use a single national agency to pool the money and pay providers.",
+    "answer": true,
+    "explanation": "Payroll is a way to raise revenue. The number of pools and the organisation that pays providers are separate design choices."
+  },
+  {
+    "id": "health-systems.q.004",
+    "topic": "health-systems.funding",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "During a recession, formal employment falls in a system funded largely by payroll contributions. Explain a possible effect on revenue and a policy to preserve coverage.",
+    "answer": "If less income is subject to contributions, the insurance pool may collect less while people still need care. A government could transfer tax revenue into the pool and protect eligibility during unemployment. The size of the transfer would depend on the contribution shortfall and expected spending.",
+    "explanation": "Separate the amount of money raised from the rules that determine continued eligibility. Those two problems can require different fixes."
+  },
+  {
+    "id": "health-systems.q.005",
+    "topic": "health-systems.hybrid-funding",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A country finances a basic package with taxes and requires residents to enrol in a fund for selected specialist services. Employers can buy optional dental cover. Which description best fits?",
+    "options": [
+      "Tax funding for all three packages because the basic package is tax funded",
+      "Compulsory insurance for all three packages because enrolment in a fund is required",
+      "A mix of tax funding, compulsory insurance and voluntary supplementary cover",
+      "A mix of tax funding and direct patient payment because the dental package is optional"
+    ],
+    "answer": "C",
+    "explanation": "Each package has a different financing arrangement. Buying optional insurance still spreads costs through a fund, whereas direct payment happens when a person uses care."
+  },
+  {
+    "id": "health-systems.q.006",
+    "topic": "health-systems.hybrid-funding",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "A tax-funded pool covers pensioners and a contribution-funded pool covers most workers. The pensioner pool faces higher costs per person. Propose a way to protect access while keeping both pools.",
+    "answer": "A transfer could adjust each pool's resources for its members' expected health needs. Both pools could also guarantee the same essential benefits. To assess the change, compare access and out-of-pocket costs for people with similar needs across the two pools.",
+    "explanation": "A convincing answer connects funding to differences in expected need and explains how to tell whether members actually receive comparable care."
+  },
+  {
+    "id": "health-systems.q.007",
+    "topic": "health-systems.coverage",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An insurance programme adds all residents to its enrolment register. It keeps the same service list and the same charges at the point of care. What has the programme expanded?",
+    "options": [
+      "The share of residents enrolled",
+      "The range of services included",
+      "The share of treatment costs paid by the programme",
+      "The share of residents who can reach a provider"
+    ],
+    "answer": "A",
+    "explanation": "Enrolment tells us who is covered. To judge what that coverage provides, check the services included, the costs patients bear and whether people can obtain care."
+  },
+  {
+    "id": "health-systems.q.008",
+    "topic": "health-systems.coverage",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "Two districts cover the same visits on the same terms, but eligible residents in one district are less likely to attend a follow-up visit. Give two explanations and one way to distinguish them.",
+    "answer": "Residents may face longer journeys or have less flexibility to attend during working hours. Ask people who missed visits about travel time and appointment timing, then compare attendance when a clinic offers an evening slot and when it offers a closer location.",
+    "explanation": "Use plausible access barriers that can persist even when formal coverage is the same. Describe evidence that could distinguish them."
+  },
+  {
+    "id": "health-systems.q.009",
+    "topic": "health-systems.provision",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A hospital and independent family practices agree on a referral protocol and share discharge plans. The insurer keeps its contracts and owns no facilities. What changed most directly?",
+    "options": [
+      "Integration of the insurer with healthcare providers",
+      "The source of money used to finance hospital care",
+      "The legal ownership of the family practices",
+      "Coordination between primary and hospital care"
+    ],
+    "answer": "D",
+    "explanation": "The protocol and records coordinate care between settings. They can do so even when the insurer, hospital and family practices remain separate organisations."
+  },
+  {
+    "id": "health-systems.q.010",
+    "topic": "health-systems.provision",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "After clinics introduce a referral requirement for a specialist service, the number of specialist visits falls. What evidence would help determine whether the change improved care?",
+    "answer": "Check whether patients who needed treatment reached it promptly and whether visits with little expected benefit fell. Look at time to diagnosis, urgent admissions and reports of unmet need alongside visit counts. Comparing these measures with credible trends in similar clinics would strengthen the evaluation.",
+    "explanation": "The same fall in visits could reflect better coordination or missed care. Test those explanations using outcomes related to necessity and timeliness."
+  },
+  {
+    "id": "health-systems.q.011",
+    "topic": "health-systems.workforce",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Two districts with the same number of nurses per resident have the same number of nursing hours available per resident.",
+    "answer": false,
+    "explanation": "Headcounts give the same weight to part-time and full-time staff. Compare hours worked or full-time equivalents, then consider where staff work and what patients need."
+  },
+  {
+    "id": "health-systems.q.012",
+    "topic": "health-systems.workforce",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "A region trains more clinicians, but remote clinics still have recurring vacancies. Suggest one policy and two measures to tell whether it helps.",
+    "answer": "Offer a rural retention package that combines clinical supervision with more predictable rotas. Track how many funded posts remain vacant and how many newly recruited clinicians stay for at least a year. Compare results with similar clinics and check whether waiting times also improve.",
+    "explanation": "A policy can improve recruitment and still leave a retention problem. Measure who is available to provide care over time."
+  },
+  {
+    "id": "health-systems.q.013",
+    "topic": "health-systems.payment",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A clinic switches from a fee for every visit to a fixed quarterly payment for each person enrolled. What happens to the clinic's payment when an already enrolled person makes one extra visit?",
+    "options": [
+      "The extra visit no longer earns its own fee under the new payment rule",
+      "The clinic earns the quarterly payment again for the same person",
+      "The clinic earns a higher payment because the visit indicates greater need",
+      "The clinic loses part of the quarterly payment automatically"
+    ],
+    "answer": "A",
+    "explanation": "The unit paid for is an enrolled person over a period. The clinic still incurs the cost of the additional visit. Care standards and separately funded services can affect how the clinic responds."
+  },
+  {
+    "id": "health-systems.q.014",
+    "topic": "health-systems.payment",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "A hospital is paid a set amount for an episode of care. Identify one change it might make to manage its costs and one safeguard against a harmful response.",
+    "answer": "The hospital might plan discharge earlier to reduce the cost of each episode. That can help when patients can safely recover at home. If discharge happens before patients are ready, readmissions may rise. Review risk-adjusted readmissions alongside discharge timing to detect a possible problem.",
+    "explanation": "The answer should connect the episode payment to a decision, then identify a measure that can flag a harm the cost figures would miss."
+  },
+  {
+    "id": "health-systems.q.015",
+    "topic": "health-systems.payment",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An insurer adds a higher payment category for complex cases. Reported complexity rises immediately. Which check best tests whether patients became sicker or the hospital changed how it coded similar cases?",
+    "options": [
+      "Calculate the extra revenue generated by the new payment category",
+      "Count admissions before and after the change",
+      "Ask whether the hospital reduced the average cost of all admissions",
+      "Review comparable patient records against a consistent clinical definition"
+    ],
+    "answer": "D",
+    "explanation": "Consistent review can test whether similar clinical records received different codes after the payment change. Activity and revenue show the size of the change but cannot explain its cause on their own."
+  },
+  {
+    "id": "health-systems.q.016",
+    "topic": "health-systems.patient-choice",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Patients can choose between clinics, all paid the same amount per completed visit. Which condition makes it more likely that shorter waits attract more patients?",
+    "options": [
+      "Clinics receive their entire annual budget in advance",
+      "Patients can compare current waits and travel to an alternative clinic",
+      "Patients can change their insurer once a year",
+      "The allocation office records which patients would prefer a different clinic"
+    ],
+    "answer": "B",
+    "explanation": "Preferences influence demand when patients have usable information and can act on it. If switching is practical, a shorter wait can attract patients and increase visit revenue."
+  },
+  {
+    "id": "health-systems.q.017",
+    "topic": "health-systems.patient-choice",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "After patients gain more choice, recovery outcomes improve across the network. Explain two mechanisms and how to investigate which one contributed.",
+    "answer": "More patients could attend clinics that already had better results, or clinics could improve the care they deliver. Track how patients moved between clinics and compare outcomes within each clinic for patients with similar initial severity. Check whether a separate policy changed care or reporting at the same time.",
+    "explanation": "Movement between clinics and improvement within clinics are different mechanisms. Aggregate outcomes alone provide too little information to distinguish them."
+  },
+  {
+    "id": "health-systems.q.018",
+    "topic": "health-systems.patient-choice",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A provider-choice pilot starts at the same time as extra weekend appointments. Waiting times fall. Which comparison is most useful for studying the effect of choice on waits?",
+    "options": [
+      "Waiting times in the pilot region before and after both changes",
+      "Waiting times in the fastest and slowest clinics after the pilot",
+      "Waiting-time trends in similar areas that added appointments but introduced choice at different times",
+      "Changes in the number of people who know they have a choice"
+    ],
+    "answer": "C",
+    "explanation": "That comparison can help separate the effect of expanded appointment capacity from the effect of choice. Its credibility depends on whether the areas had similar trends and other comparable conditions."
+  },
+  {
+    "id": "health-systems.q.019",
+    "topic": "health-systems.reforms",
+    "type": "true-false",
+    "difficulty": "medium",
+    "question": "Opening regional health offices can be an administrative reform even if the national ministry still sets policy and controls spending.",
+    "answer": true,
+    "explanation": "Moving administration closer to providers is possible while the central body retains decision-making authority. Check who can set rules, move funds and answer for results."
+  },
+  {
+    "id": "health-systems.q.020",
+    "topic": "health-systems.reforms",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "A region wants to adopt a nearby region's single booking service because the other region reports shorter waiting times. What should the region check before adopting it?",
+    "answer": "Check whether the booking service made spare slots easier to find and whether that could help locally. Compare clinic capacity, system compatibility and alternatives for people without reliable internet. Check whether the other region added staff at the same time. Pilot the service and track access as well as waiting times.",
+    "explanation": "A credible proposal explains how the reform is supposed to work and tests whether its necessary conditions hold in the new setting."
+  },
+  {
+    "id": "health-systems.q.021",
+    "topic": "health-systems.politics",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Inviting a patient organisation to a public hearing establishes that it had a deciding vote on the policy.",
+    "answer": false,
+    "explanation": "A hearing allows organisations to offer evidence and represent interests. Decision rules and the policy record show who had formal authority and how input was used."
+  },
+  {
+    "id": "health-systems.q.022",
+    "topic": "health-systems.politics",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "A council plans to shift resources from hospital care to neighbourhood services. Hospitals, clinic staff and patients disagree on the timetable. Suggest a way to manage the disagreement.",
+    "answer": "Ask each group which risks would make the change difficult. Hospitals may worry about abrupt staffing changes, clinics about taking on work before hiring, and patients about losing access. Set public criteria for moving to the next phase, such as filled posts and access targets, then review the results with the affected groups.",
+    "explanation": "Name the interests that drive disagreement and show how the decision process can address the risks while keeping responsibility clear."
+  }
+]

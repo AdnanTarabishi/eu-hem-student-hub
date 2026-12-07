@@ -23,7 +23,9 @@
       "resources.json"
     ],
     "health-systems": [
-      "topics.json"
+      "topics.json",
+      "flashcards.json",
+      "questions.json"
     ],
     "international-law-health": [
       "topics.json"
