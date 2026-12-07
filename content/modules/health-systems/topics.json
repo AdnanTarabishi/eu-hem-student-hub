@@ -1,4 +1,5 @@
 [
+  {"id": "health-systems.study-guide", "title": "Health Systems study guide", "notes": "notes/study-guide.md"},
   {"id": "health-systems.evolution", "title": "How OECD health systems evolved"},
   {"id": "health-systems.funding", "title": "Funding models: tax-based, social insurance, voluntary insurance"},
   {"id": "health-systems.provision", "title": "Models of care provision"},
