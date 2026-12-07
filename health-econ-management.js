@@ -4,6 +4,8 @@
 
   const COURSE_ID = "fund-health-econ-management";
   const ECON_MODULE_ID = "fund-health-economics";
+  const MANAGEMENT_MODULE_ID = "fund-healthcare-management";
+  const MANAGEMENT_GUIDE_ID = MANAGEMENT_MODULE_ID + ".study-guide";
   const PATH_FILE = "content/modules/fund-health-economics/learning-path.json";
 
   const esc = (value) =>
@@ -52,6 +54,12 @@
         session.topic &&
         ids.has(session.topic),
     );
+  }
+
+  function managementGuideLink(module, ctx, className) {
+    const guide = module.topics.find((topic) => topic.id === MANAGEMENT_GUIDE_ID && topic.notes);
+    if (!guide) return null;
+    return ctx.pageLink("Open Management study guide →", { tab: "topics", topic: guide.id }, className);
   }
 
   async function prepare(module, read = fetchText) {
@@ -310,13 +318,12 @@
         ctx.pageLink("Open learning path →", { tab: "lectures" }, "hem-button"),
       );
     } else {
-      footer.append(
-        el(
-          "span",
-          "hem-module-availability is-upcoming",
-          "Study materials have not been added to the Hub yet. Check the official module page or Virtuale for current materials.",
-        ),
-      );
+      const guide = managementGuideLink(module, ctx, "hem-button");
+      if (guide) {
+        footer.appendChild(guide);
+      } else {
+        footer.appendChild(el("span", "hem-module-availability is-upcoming", "Check Virtuale for official materials."));
+      }
       if (module.info.officialUrl) {
         const official = link("Official module page →", module.info.officialUrl, "hem-button hem-secondary");
         official.target = "_blank";
@@ -599,7 +606,7 @@
       empty.hidden = visible !== 0;
     });
 
-    const management = ctx.course.modules.find((module) => module.id === "fund-healthcare-management");
+    const management = ctx.course.modules.find((module) => module.id === MANAGEMENT_MODULE_ID);
     if (management) {
       const transition = el("section", "hem-management-next");
       transition.innerHTML = `
@@ -612,9 +619,10 @@
           <strong>${management.info.cfu} CFU</strong>
           <span>${esc(management.info.professors.join(", "))}</span>
           <span>${formatDay(management.info.teachingStart, { day: "numeric", month: "short" })} – ${formatDay(management.info.teachingEnd, { day: "numeric", month: "short" })}</span>
-          <small>Lecture study pages will be added when the official module materials become available.</small>
         </div>
       `;
+      const guide = managementGuideLink(management, ctx, "hem-link");
+      if (guide) transition.firstElementChild.appendChild(guide);
       panel.appendChild(transition);
     }
   }
