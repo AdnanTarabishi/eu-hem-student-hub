@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fund-econometrics.fc.001",
+    "topic": "fund-econometrics.regression",
+    "front": "A simple regression of delivery time in minutes on distance in kilometres has a slope of 4. How do you read it?",
+    "back": "One additional kilometre is associated with 4 additional minutes of fitted delivery time."
+  },
+  {
+    "id": "fund-econometrics.fc.002",
+    "topic": "fund-econometrics.regression",
+    "front": "A model predicts 32 minutes for a trip that takes 37 minutes. What is the residual?",
+    "back": "The residual is observed minus fitted, so it is 5 minutes. The positive value shows that this trip took longer than the fitted prediction."
+  },
+  {
+    "id": "fund-econometrics.fc.003",
+    "topic": "fund-econometrics.multiple-regression",
+    "front": "A rent regression includes floor area and distance from a station. What does the floor-area coefficient compare?",
+    "back": "It compares fitted rents for homes one unit apart in floor area at the same distance from the station. A causal interpretation requires additional assumptions."
+  },
+  {
+    "id": "fund-econometrics.fc.004",
+    "topic": "fund-econometrics.multiple-regression",
+    "front": "More experienced workers tend to get more training, and experience raises productivity. What bias can follow if a training regression omits experience?",
+    "back": "In a two-predictor linear model with exogenous predictors, the training coefficient is biased upward. Experience is positively associated with training and with productivity at a given training level."
+  },
+  {
+    "id": "fund-econometrics.fc.005",
+    "topic": "fund-econometrics.data-issues",
+    "front": "You change the outcome in a linear cost regression from euros to thousands of euros. What happens to the fitted coefficients?",
+    "back": "Each coefficient, including the intercept, is divided by 1,000. Its standard error is divided by the same amount, so the t statistic for testing a zero coefficient is unchanged."
+  },
+  {
+    "id": "fund-econometrics.fc.006",
+    "topic": "fund-econometrics.data-issues",
+    "front": "In a log-log regression of electricity use on floor area, the floor-area coefficient is 0.6. What does it mean?",
+    "back": "A 1% increase in floor area corresponds to about a 0.6% increase in fitted electricity use, holding the other regressors fixed. The coefficient is an elasticity."
+  },
+  {
+    "id": "fund-econometrics.fc.007",
+    "topic": "fund-econometrics.indicators",
+    "front": "A regression includes an intercept and an indicator for each of three mutually exclusive regions that cover the sample. Why drop one indicator?",
+    "back": "The three indicators sum to one, duplicating the intercept and creating perfect collinearity. The omitted region becomes the reference for the remaining region coefficients."
+  },
+  {
+    "id": "fund-econometrics.fc.008",
+    "topic": "fund-econometrics.indicators",
+    "front": "A model includes experience, a remote-work indicator and their interaction. What does the interaction coefficient measure?",
+    "back": "It measures the difference in the experience slope between remote and on-site workers. Add it to the experience coefficient to get the remote-work slope."
+  },
+  {
+    "id": "fund-econometrics.fc.009",
+    "topic": "fund-econometrics.joint-tests",
+    "front": "How would you test whether two location indicators both have zero coefficients?",
+    "back": "Use a joint F test of both restrictions in the classical regression setting. Use the robust joint test when the model uses heteroskedasticity-robust inference."
+  },
+  {
+    "id": "fund-econometrics.fc.010",
+    "topic": "fund-econometrics.joint-tests",
+    "front": "A joint test rejects the hypothesis that three coefficients are all zero. What does that tell you about the individual coefficients?",
+    "back": "The data provide evidence against the three restrictions taken together. Use individual tests or confidence intervals to assess specific coefficients."
+  },
+  {
+    "id": "fund-econometrics.fc.011",
+    "topic": "fund-econometrics.causal-inference",
+    "front": "What are a participant's two potential outcomes in an evaluation of a free transit pass?",
+    "back": "One is the participant's outcome if they receive the pass. The other is their outcome in the same setting without the pass. The individual causal effect is the difference between those two outcomes."
+  },
+  {
+    "id": "fund-econometrics.fc.012",
+    "topic": "fund-econometrics.causal-inference",
+    "front": "People who already cycle frequently are more likely to sign up for a route-planning service. What could bias a comparison of cycling after sign-up?",
+    "back": "Subscribers may have cycled more even without the service. Their higher post-sign-up cycling can therefore reflect both the service's effect and differences in who enrolled."
+  },
+  {
+    "id": "fund-econometrics.fc.013",
+    "topic": "fund-econometrics.experiments",
+    "front": "Why can random assignment support a causal estimate even if two experimental groups differ somewhat at baseline?",
+    "back": "Random assignment makes the groups comparable on average over repeated random assignments. Some baseline differences occur by chance in a particular sample."
+  },
+  {
+    "id": "fund-econometrics.fc.014",
+    "topic": "fund-econometrics.experiments",
+    "front": "A lottery offers a workshop, and some winners skip it. How would you estimate the intention-to-treat effect?",
+    "back": "Compare average outcomes by original lottery assignment. This estimates the effect of being offered the workshop, with take-up as it occurred."
+  },
+  {
+    "id": "fund-econometrics.fc.015",
+    "topic": "fund-econometrics.difference-in-differences",
+    "front": "Recycling rises from 40% to 52% in a town with a new collection rule and from 35% to 40% in a comparison town. What is the DiD estimate?",
+    "back": "The treated town gained 12 percentage points and the comparison town gained 5. The difference-in-differences estimate is 7 percentage points."
+  },
+  {
+    "id": "fund-econometrics.fc.016",
+    "topic": "fund-econometrics.difference-in-differences",
+    "front": "What does the parallel-trends assumption say about the groups in the absence of the policy?",
+    "back": "Their average outcomes would have changed by the same amount over time without the policy. Before the policy, similar trends can support the assumption."
+  },
+  {
+    "id": "fund-econometrics.fc.017",
+    "topic": "fund-econometrics.instrumental-variables",
+    "front": "What does the first-stage regression check when a lottery offer is used as an instrument for taking a training course?",
+    "back": "It checks whether the offer changes course take-up. A weak first stage can make the instrumental-variable estimate imprecise and conventional inference unreliable."
+  },
+  {
+    "id": "fund-econometrics.fc.018",
+    "topic": "fund-econometrics.instrumental-variables",
+    "front": "A lottery offer intended to change workshop attendance also gives winners a cash payment. Which instrumental-variable assumption is at risk if the outcome is spending?",
+    "back": "The exclusion restriction is at risk. The cash payment could affect spending through a route independent of workshop attendance."
+  },
+  {
+    "id": "fund-econometrics.fc.019",
+    "topic": "fund-econometrics.regression-discontinuity",
+    "front": "A programme starts for buildings with a score at or above 70. Whose outcomes does a sharp regression discontinuity estimate compare?",
+    "back": "It compares the limiting outcomes for buildings just above and below 70. If potential outcomes would change smoothly through that cutoff and eligibility determines treatment, the jump estimates a treatment effect local to the cutoff."
+  },
+  {
+    "id": "fund-econometrics.fc.020",
+    "topic": "fund-econometrics.regression-discontinuity",
+    "front": "Building owners can influence their scores and many appear just above the eligibility cutoff. Why is that a concern?",
+    "back": "Owners who move past the cutoff may differ from those who remain below in ways that affect the outcome. Check for bunching and discontinuities in pre-treatment characteristics."
+  }
+]

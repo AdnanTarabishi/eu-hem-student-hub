@@ -121,8 +121,12 @@ const mime = {
       for (const professor of info.professors) assert.ok(text.includes(professor), professor);
       assert.match(text, new RegExp(info.cfu + "\\s*CFU"));
     }
-    assert.match(await modules.last().innerText(), /not yet|awaiting|coming|no interactive/i);
-    assert.equal(await modules.last().locator('a[href*="lecture.html"]').count(), 0);
+    const econometrics = modules.last();
+    assert.match(await econometrics.innerText(), /Study guides available/);
+    const econometricsGuide = econometrics.getByRole("link", { name: "Open Econometrics study guide" });
+    assert.equal(new URL(await econometricsGuide.getAttribute("href"), base).searchParams.get("topic"), "fund-econometrics.study-guide");
+    const econometricsPractice = econometrics.getByRole("link", { name: "Practise Econometrics" });
+    assert.equal(new URL(await econometricsPractice.getAttribute("href"), base).searchParams.get("practiceModule"), "fund-econometrics");
     assert.match(await page.locator(".fc-exam-card").innerText(), new RegExp(study.exam.minutes + " minutes"));
     assert.ok((await page.locator(".fc-exam-card").innerText()).includes(study.exam.passMark));
     assert.deepEqual(await page.locator(".fc-exam-parts li strong").allTextContents(), study.exam.sections.map(s => s.weight + "%"));

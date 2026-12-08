@@ -1,4 +1,14 @@
 [
-  {"id": "fund-econometrics.regression", "title": "Regression models"},
-  {"id": "fund-econometrics.causal-inference", "title": "Causal inference methods"}
+  {"id": "fund-econometrics.study-guide", "title": "Fundamentals of Econometrics study guide", "notes": "notes/study-guide.md"},
+  {"id": "fund-econometrics.regression", "title": "Simple regression and output interpretation", "notes": "notes/regression.md"},
+  {"id": "fund-econometrics.multiple-regression", "title": "Multiple regression and omitted variables", "notes": "notes/multiple-regression.md"},
+  {"id": "fund-econometrics.data-issues", "title": "Practical data issues and functional form", "notes": "notes/data-issues.md"},
+  {"id": "fund-econometrics.indicators", "title": "Indicator variables and interactions", "notes": "notes/indicators.md"},
+  {"id": "fund-econometrics.joint-tests", "title": "Inference, joint tests and the F-statistic", "notes": "notes/joint-tests.md"},
+  {"id": "fund-econometrics.causal-inference", "title": "Causality and potential outcomes", "notes": "notes/causal-inference.md"},
+  {"id": "fund-econometrics.experiments", "title": "Randomised trials and case studies", "notes": "notes/experiments.md"},
+  {"id": "fund-econometrics.difference-in-differences", "title": "Difference-in-differences", "notes": "notes/difference-in-differences.md"},
+  {"id": "fund-econometrics.instrumental-variables", "title": "Instrumental variables", "notes": "notes/instrumental-variables.md"},
+  {"id": "fund-econometrics.regression-discontinuity", "title": "Regression discontinuity", "notes": "notes/regression-discontinuity.md"},
+  {"id": "fund-econometrics.research-poster", "title": "Critical reading and poster preparation", "notes": "notes/research-poster.md"}
 ]

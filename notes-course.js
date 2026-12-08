@@ -255,7 +255,18 @@ function renderPage() {
   if (tab === "topics" && !custom) renderTopics(panel, params);
   if (tab === "concepts" && !custom) renderConcepts(panel);
   if (tab === "practice") {
-    if (page.course.modules?.some(module => module.id === "fund-statistics")) {
+    const practiceModule = page.course.modules.find(module =>
+      module.id === params.practiceModule && (module.questions.length || module.flashcards.length));
+    if (practiceModule) {
+      const scope = createElement("div", "plan-status-box");
+      scope.append(
+        createElement("strong", null, practiceModule.info.name + " · "),
+        pageLink("Practice for all modules →", { tab: "practice" }),
+      );
+      panel.appendChild(scope);
+    }
+    if ((!practiceModule || practiceModule.id === "fund-statistics") &&
+        page.course.modules.some(module => module.id === "fund-statistics")) {
       const callout = createElement("section", "fc-source-card");
       callout.appendChild(createElement("h2", null, "Learn statistics by solving"));
       callout.appendChild(createElement("p", null, "Practise numerical answers, multiple selections and written interpretations. Choose immediate feedback or a self-test, resume your session and revisit mistakes. Core Topics 1–5 are selected by default."));
@@ -264,7 +275,7 @@ function renderPage() {
       callout.appendChild(start);
       panel.appendChild(callout);
     }
-    renderPractice(panel, { course: page.course, params, topicTitle, topicLink, navigate });
+    renderPractice(panel, { course: practiceModule || page.course, params, topicTitle, topicLink, navigate });
   }
   if (tab === "resources" && !custom) renderResources(panel);
   highlightTarget();

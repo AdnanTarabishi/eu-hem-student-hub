@@ -5,7 +5,9 @@
       "topics.json"
     ],
     "fund-econometrics": [
-      "topics.json"
+      "topics.json",
+      "flashcards.json",
+      "questions.json"
     ],
     "fund-health-economics": [
       "topics.json",

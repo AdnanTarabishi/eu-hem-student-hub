@@ -1,0 +1,350 @@
+[
+  {
+    "id": "fund-econometrics.q.001",
+    "topic": "fund-econometrics.regression",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A fitted regression predicts library visits per month as 10 − 1.5 × travel time in hours. How do predicted visits differ for two people whose travel times differ by two hours?",
+    "options": [
+      "The person with the longer trip is predicted to make 1.5 fewer visits",
+      "The person with the longer trip is predicted to make 3 fewer visits",
+      "The person with the longer trip is predicted to make 3 more visits",
+      "The person with the longer trip is predicted to make exactly 7 visits"
+    ],
+    "answer": "B",
+    "explanation": "The fitted difference is −1.5 × 2 = −3 visits per month. This compares fitted outcomes at two travel times."
+  },
+  {
+    "id": "fund-econometrics.q.002",
+    "topic": "fund-econometrics.regression",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "A regression of delivery time in minutes on packing staff gives a slope of −6 and a standard error of 2. Test whether the slope is zero and interpret an approximate 95% confidence interval. Use 1.96 as the large-sample critical value.",
+    "answer": "The test statistic is −6 ÷ 2 = −3, so we reject zero at the 5% level. The interval is −6 ± 1.96 × 2, or [−9.92, −2.08]. One additional packing worker is associated with an estimated 6 fewer minutes of delivery time. A causal interpretation would require evidence about how staffing was assigned.",
+    "explanation": "Report the estimate, the test decision and the interval in minutes per additional worker."
+  },
+  {
+    "id": "fund-econometrics.q.003",
+    "topic": "fund-econometrics.regression",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "If a fitted model predicts a 12-minute wait and the observed wait is 15 minutes, the residual is +3 minutes.",
+    "answer": true,
+    "explanation": "The residual is the observed value minus the fitted value. A positive residual means the model underpredicted this observation."
+  },
+  {
+    "id": "fund-econometrics.q.004",
+    "topic": "fund-econometrics.multiple-regression",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Stores with more advertising tend to occupy busier streets, and foot traffic raises sales at a given level of advertising. Assuming linear relationships and no other confounders, what direction of omitted-variable bias would you expect in the advertising slope if foot traffic is left out?",
+    "options": [
+      "The estimated advertising slope would tend to be too low",
+      "The slope would be unchanged, but its standard error would rise",
+      "The estimated advertising slope would tend to be too high",
+      "The effect on the slope depends only on the sample size"
+    ],
+    "answer": "C",
+    "explanation": "Advertising is positively associated with the omitted variable, and the omitted variable has a positive effect on sales. The simple advertising slope tends to pick up some of that positive effect."
+  },
+  {
+    "id": "fund-econometrics.q.005",
+    "topic": "fund-econometrics.multiple-regression",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "After controlling for shift length and number of orders, the estimated association between team experience and packing mistakes is −0.8 per additional year. Interpret the coefficient and give one reason to be cautious about a causal claim.",
+    "answer": "Teams with the same shift length and number of orders are predicted to make 0.8 fewer mistakes on average for each additional year of team experience. More experienced teams may receive simpler kinds of orders. Order complexity could affect mistakes and experience assignments even after accounting for order count.",
+    "explanation": "Include the outcome and predictor units, the conditions held fixed and a plausible source of remaining confounding."
+  },
+  {
+    "id": "fund-econometrics.q.006",
+    "topic": "fund-econometrics.multiple-regression",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A model includes the same trip distance measured in both kilometres and metres. Why can ordinary least squares fail to report both coefficients?",
+    "options": [
+      "The two distance columns contain exactly the same information after rescaling",
+      "The model needs a binary outcome whenever the units differ",
+      "Changing the scale makes measurement errors larger in both columns",
+      "The model can estimate either slope only if the other is statistically significant"
+    ],
+    "answer": "A",
+    "explanation": "Every metres value is 1,000 times the corresponding kilometres value. Different pairs of slopes can make identical predictions, so separate slopes cannot be estimated from these columns."
+  },
+  {
+    "id": "fund-econometrics.q.007",
+    "topic": "fund-econometrics.data-issues",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a model of log weekly revenue, the coefficient on an extra evening opening is 0.20. With other regressors fixed, what is the exact percentage difference in the exponentiated fitted value?",
+    "options": [
+      "0.20%",
+      "18.13%",
+      "20.00%",
+      "22.14%"
+    ],
+    "answer": "D",
+    "explanation": "Exponentiating the difference in fitted logs gives a ratio of exp(0.20). That is a 100 × (exp(0.20) − 1) ≈ 22.14% difference. The 20% figure is a linear approximation."
+  },
+  {
+    "id": "fund-econometrics.q.008",
+    "topic": "fund-econometrics.data-issues",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "Two versions of the same OLS output show the same coefficient of 5. The usual standard error is 1 and the heteroskedasticity-robust standard error is 3. Compare their 5% test decisions and explain what the robust calculation changes. Use 1.96 as the critical value.",
+    "answer": "The usual statistic is 5 ÷ 1 = 5, so it rejects zero. The robust statistic is 5 ÷ 3 ≈ 1.67, so it does not reject zero. Robust standard errors change the estimated precision while leaving the OLS coefficient at 5. If observations are independent and error variance differs across observations, use the robust inference.",
+    "explanation": "Both calculations use the same fitted line. The decision changes because the variance estimate changes. A different method may be needed if the observations are correlated."
+  },
+  {
+    "id": "fund-econometrics.q.009",
+    "topic": "fund-econometrics.data-issues",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "Adding another predictor to an OLS model with an intercept, on the same observations and outcome, can make its ordinary R² fall.",
+    "answer": false,
+    "explanation": "The expanded model can always set the new coefficient to zero and reproduce the old fit. Its ordinary R² can stay the same or rise, while adjusted R² may fall."
+  },
+  {
+    "id": "fund-econometrics.q.010",
+    "topic": "fund-econometrics.indicators",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Predicted inspection time is 40 + 6 × evening − 2 × trainee + 4 × evening × trainee, in minutes. Both indicators equal 0 or 1. For trainees, how does evening compare with daytime inspection?",
+    "options": [
+      "Evening inspection is predicted to take 4 minutes longer",
+      "Evening inspection is predicted to take 10 minutes longer",
+      "Evening inspection is predicted to take 6 minutes longer",
+      "Evening inspection is predicted to take 8 minutes longer"
+    ],
+    "answer": "B",
+    "explanation": "With trainee set to 1, the evening effect is 6 + 4 = 10 minutes. The trainee coefficient appears in both predictions and cancels in the comparison."
+  },
+  {
+    "id": "fund-econometrics.q.011",
+    "topic": "fund-econometrics.indicators",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "A logit model for completing an online form reports a coefficient of 0.69 on an indicator for receiving a reminder. Interpret the difference in odds and explain what you need to report a difference in probabilities.",
+    "answer": "At the same values of other predictors, the predicted odds with a reminder are exp(0.69) ≈ 1.99 times the predicted odds without it. To find the change in predicted probability, choose values for the other predictors, compute the probability with the indicator set to 0 and to 1, and subtract.",
+    "explanation": "An odds ratio stays the same across covariate values in this model without interactions. The corresponding change in probability depends on the baseline probability."
+  },
+  {
+    "id": "fund-econometrics.q.012",
+    "topic": "fund-econometrics.indicators",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "If every observation belongs to exactly one of three regions, including all three region indicators with an intercept creates perfect collinearity.",
+    "answer": true,
+    "explanation": "The indicators sum to 1 for every observation, which duplicates the intercept column. Leaving out one region makes it the reference group."
+  },
+  {
+    "id": "fund-econometrics.q.013",
+    "topic": "fund-econometrics.joint-tests",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A regression with 53 observations, an intercept and two slopes has residual sum of squares 100. The intercept-only model has residual sum of squares 150. Under the classical assumptions, what is the overall F statistic for both slopes being zero?",
+    "options": [
+      "12.5",
+      "25",
+      "50",
+      "6.25"
+    ],
+    "answer": "A",
+    "explanation": "There are two restrictions and 53 − 3 = 50 unrestricted residual degrees of freedom. Divide (150 − 100) ÷ 2 by 100 ÷ 50 to get 12.5."
+  },
+  {
+    "id": "fund-econometrics.q.014",
+    "topic": "fund-econometrics.joint-tests",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "An unrestricted OLS model with 65 observations, four slopes and an intercept has residual sum of squares 180. Removing two of those predictors raises it to 198. Compute the classical partial F statistic and give the 5% decision when the critical value is 3.15.",
+    "answer": "The restricted model imposes two restrictions. The unrestricted residual degrees of freedom are 65 − 5 = 60. The statistic is [(198 − 180) ÷ 2] ÷ [180 ÷ 60] = 3. With degrees of freedom (2, 60), 3 is below 3.15, so we do not reject that the two omitted slopes are jointly zero at 5%.",
+    "explanation": "The restriction count supplies the numerator degrees of freedom. The unrestricted model supplies the residual variance estimate and denominator degrees of freedom."
+  },
+  {
+    "id": "fund-econometrics.q.015",
+    "topic": "fund-econometrics.joint-tests",
+    "type": "true-false",
+    "difficulty": "hard",
+    "question": "Reporting heteroskedasticity-robust standard errors for individual coefficients also makes the classical residual-sum-of-squares F test robust to unequal error variances.",
+    "answer": false,
+    "explanation": "The classical residual-sum-of-squares calculation uses a common error variance. Use a joint test based on the appropriate robust covariance matrix when error variance differs across observations."
+  },
+  {
+    "id": "fund-econometrics.q.016",
+    "topic": "fund-econometrics.causal-inference",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Participants who volunteer for evening language classes later score higher. Which fact most directly suggests that some of this difference may come from selection?",
+    "options": [
+      "The same test is administered to volunteers and non-volunteers",
+      "The classes and assessments are held in different buildings",
+      "Volunteers complete more practice exercises after classes start",
+      "Volunteers studied the language more often even before classes started"
+    ],
+    "answer": "D",
+    "explanation": "Prior language study could increase both the chance of volunteering and the later test score. In-class practice could instead be part of how the class affects outcomes."
+  },
+  {
+    "id": "fund-econometrics.q.017",
+    "topic": "fund-econometrics.causal-inference",
+    "type": "short-answer",
+    "difficulty": "medium",
+    "question": "A shop that adopted new shelving filled 30 orders per hour afterward. A different shop kept the old shelving and filled 25. State the missing counterfactual and explain when 5 would be a credible estimate of the effect.",
+    "answer": "The missing outcome is how many orders per hour the adopting shop would have filled at the same time if it had kept the old shelving. The 5-order difference can estimate the effect if the comparison shop gives a believable estimate of that missing outcome. Pre-existing differences in staff, demand or layout could make the comparison misleading.",
+    "explanation": "Define the alternative outcome for the same unit and time. Then say what assumption makes the available comparison useful."
+  },
+  {
+    "id": "fund-econometrics.q.018",
+    "topic": "fund-econometrics.causal-inference",
+    "type": "true-false",
+    "difficulty": "hard",
+    "question": "Controlling for hours of practice after a coaching programme starts may remove part of the programme's total effect on a skills test.",
+    "answer": true,
+    "explanation": "If coaching raises practice time and practice improves test scores, practice lies on one pathway from coaching to scores. Holding it fixed changes the comparison."
+  },
+  {
+    "id": "fund-econometrics.q.019",
+    "topic": "fund-econometrics.experiments",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A raffle randomly offers some applicants free access to career coaching. A few who receive the offer decline. Which comparison estimates the effect of being offered coaching?",
+    "options": [
+      "Everyone offered coaching versus everyone who was not offered coaching",
+      "Applicants who attend coaching versus applicants who do not",
+      "Applicants who attend coaching versus applicants who win the raffle and decline",
+      "Applicants who decline coaching afterward versus the same applicants before the raffle"
+    ],
+    "answer": "A",
+    "explanation": "The intention-to-treat comparison follows random assignment. Actual attendance can depend on motivation or other traits that also affect outcomes."
+  },
+  {
+    "id": "fund-econometrics.q.020",
+    "topic": "fund-econometrics.experiments",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "A randomised study of an online study aid loses 30% of learners assigned the aid and 5% assigned to the comparison group. Why is the difference among remaining learners difficult to interpret? Give one check and one response.",
+    "answer": "The learners who remain may differ across groups because follow-up depends on assignment or success with the tool. Compare baseline scores and documented reasons for leaving by assignment. Try to recover follow-up outcomes regardless of participation, then show how conclusions change under plausible assumptions about the missing scores.",
+    "explanation": "Random assignment balances the groups in expectation at the start. Selective loss can undermine the balance in the observed outcomes."
+  },
+  {
+    "id": "fund-econometrics.q.021",
+    "topic": "fund-econometrics.experiments",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An experiment assigns whole classes to different feedback formats because teachers cannot use both formats within a class. What should the analysis recognise about uncertainty?",
+    "options": [
+      "Each quiz question a learner answers is an independent treatment assignment",
+      "Assignment at the class level means any learner-level comparison is invalid",
+      "Learners in one class share an assignment, so inference must account for the class clusters",
+      "Once class sizes are similar, ordinary learner-level standard errors are valid"
+    ],
+    "answer": "C",
+    "explanation": "The randomisation unit is the class. Shared teachers and environments can also make learner outcomes correlated within a class. The number of classes matters for precision."
+  },
+  {
+    "id": "fund-econometrics.q.022",
+    "topic": "fund-econometrics.difference-in-differences",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Average wait falls from 18 to 14 minutes in branches that adopt online check-in and from 19 to 17 in branches that do not. What is the two-by-two difference-in-differences estimate?",
+    "options": [
+      "−4 minutes",
+      "+2 minutes",
+      "−3 minutes",
+      "−2 minutes"
+    ],
+    "answer": "D",
+    "explanation": "The treated change is 14 − 18 = −4 and the comparison change is 17 − 19 = −2. Subtract the comparison change from the treated change to get −2 minutes."
+  },
+  {
+    "id": "fund-econometrics.q.023",
+    "topic": "fund-econometrics.difference-in-differences",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "Some community centres introduce electronic booking when they also extend opening hours. Other centres change neither policy. A difference-in-differences estimate shows higher attendance. What does the estimate tell you about booking itself?",
+    "answer": "The comparison cannot isolate booking from longer opening hours when they begin together in the same centres. Under believable parallel untreated trends and other design assumptions, the estimate can describe the effect of the package. To separate the policies, look for a group or period with different timing and check whether it provides a credible comparison.",
+    "explanation": "Examine changes that coincide with the intervention. Similar pre-policy trends help assess a design but do not identify which part of a bundled policy produced the outcome."
+  },
+  {
+    "id": "fund-econometrics.q.024",
+    "topic": "fund-econometrics.difference-in-differences",
+    "type": "true-false",
+    "difficulty": "easy",
+    "question": "One group can have higher average outcomes before a policy and still satisfy the parallel trends assumption.",
+    "answer": true,
+    "explanation": "The assumption concerns changes in average outcomes in the absence of treatment. Two groups can begin at different levels and still change by the same amount."
+  },
+  {
+    "id": "fund-econometrics.q.025",
+    "topic": "fund-econometrics.instrumental-variables",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A randomly assigned invitation raises course attendance from 20% to 50% and raises average test scores by 4.5 points. If the instrument assumptions hold, what is the Wald estimate of the effect of attendance for people induced to attend by the invitation?",
+    "options": [
+      "4.5 score points",
+      "15 score points",
+      "9 score points",
+      "1.35 score points"
+    ],
+    "answer": "B",
+    "explanation": "The reduced form is the score difference of 4.5 points. The first stage is the attendance difference of 0.50 − 0.20 = 0.30. The Wald ratio is 4.5 ÷ 0.30 = 15 points."
+  },
+  {
+    "id": "fund-econometrics.q.026",
+    "topic": "fund-econometrics.instrumental-variables",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "A randomly assigned voucher increases library visits. It also unlocks an online revision course that can improve literacy scores without a library visit. Can you use the voucher to isolate the effect of visits on scores?",
+    "answer": "The voucher is relevant because it changes visits. But it can also change scores through the online course, violating the exclusion restriction for the effect of visits. With valid randomisation, the effect of being offered the voucher can still be estimated directly. An instrument for visits would need a defensible argument that it changes scores only through visits.",
+    "explanation": "Distinguish whether the instrument moves treatment from whether it has another path to the outcome. A strong first stage cannot resolve a direct path."
+  },
+  {
+    "id": "fund-econometrics.q.027",
+    "topic": "fund-econometrics.instrumental-variables",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In an IV study the excluded instrument barely predicts programme participation. Which response addresses the most immediate concern?",
+    "options": [
+      "Declare the instrument valid if the second-stage coefficient is large",
+      "Interpret the reduced form as the effect of participation without rescaling",
+      "Check first-stage strength and use inference appropriate for a weak instrument",
+      "Drop the comparison group to increase the observed participation rate"
+    ],
+    "answer": "C",
+    "explanation": "A weak first stage can make IV estimates and conventional inference unreliable. It also gives no evidence that the instrument satisfies the exclusion or independence assumptions."
+  },
+  {
+    "id": "fund-econometrics.q.028",
+    "topic": "fund-econometrics.regression-discontinuity",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A workshop is assigned to applicants with a placement score of at least 60. The fitted follow-up outcome approaches 68 just below the cutoff and 75 just above it. Under the sharp RD assumptions, what is the estimated treatment effect?",
+    "options": [
+      "7 outcome points for applicants near the cutoff",
+      "7 outcome points averaged over all applicants",
+      "15 outcome points for applicants near the cutoff",
+      "75 outcome points for applicants who qualify"
+    ],
+    "answer": "A",
+    "explanation": "Subtract the predicted limit below the cutoff from the predicted limit above it. The difference is 75 − 68 = 7 points and applies to applicants near the cutoff."
+  },
+  {
+    "id": "fund-econometrics.q.029",
+    "topic": "fund-econometrics.regression-discontinuity",
+    "type": "short-answer",
+    "difficulty": "hard",
+    "question": "An RD study compares applications just above and below a funding threshold. Scores bunch just above the threshold after reviewers learn where it is. Why is this a concern, and what would you investigate?",
+    "answer": "If reviewers can adjust scores to move selected applications over the threshold, the nearby applications on the two sides may differ even without funding. Examine the score distribution, check whether pre-funding characteristics jump and review how scores were assigned. Also check for other rule changes at the same threshold.",
+    "explanation": "A jump in outcomes is informative only if untreated potential outcomes would change smoothly through the threshold. Sorting or another policy can create jumps that compete with the funding explanation."
+  },
+  {
+    "id": "fund-econometrics.q.030",
+    "topic": "fund-econometrics.regression-discontinuity",
+    "type": "true-false",
+    "difficulty": "hard",
+    "question": "In a fuzzy RD design, crossing the cutoff changes the probability of treatment. With a nonzero treatment jump and valid design assumptions, the outcome jump divided by the treatment jump identifies a local effect for compliers.",
+    "answer": true,
+    "explanation": "The outcome jump is the reduced form and the treatment jump is the local first stage. The ratio applies to people near the cutoff whose treatment status changes because of the eligibility rule."
+  }
+]

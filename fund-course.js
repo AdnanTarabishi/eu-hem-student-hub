@@ -88,7 +88,10 @@
     const dates=courseDates(ctx.course.info),status=teachingStatus({teachingStart:dates.start,teachingEnd:dates.end},todayKey());
     if(status){const badge=el('span',null,status.label);if(status.detail)badge.title=status.detail;meta.appendChild(badge);}
     copy.appendChild(meta);
-    const actions=el('div','fc-actions');actions.append(link('Start learning statistics →','fund-statistics.html','fc-button'),ctx.pageLink('Explore the lectures',{tab:'lectures'},'fc-button fc-button-secondary'));copy.appendChild(actions);
+    const actions=el('div','fc-actions');actions.append(link('Start learning statistics →','fund-statistics.html','fc-button'),ctx.pageLink('Explore the lectures',{tab:'lectures'},'fc-button fc-button-secondary'));
+    const econometricsGuide=ctx.course.topics.find(topic=>topic.id==='fund-econometrics.study-guide'&&topic.notes);
+    if(econometricsGuide)actions.appendChild(ctx.pageLink('Study econometrics →',{tab:'topics',topic:econometricsGuide.id},'fc-button fc-button-secondary'));
+    copy.appendChild(actions);
     const visual=el('aside','fc-evidence');
     const visualTop=el('div','fc-evidence-top');visualTop.append(el('span','fc-kicker','From data to insight'),el('span','fc-example-label','A mean & its uncertainty'));visual.appendChild(visualTop);
     // Original teaching illustration: 120 ± 1.96×2 mmHg. The link opens the real experiment.
@@ -170,12 +173,13 @@
   }
   function moduleCard(module,ctx) {
     const m=module.info,isStats=module.id===MODULE,box=el('article','fc-module-card'+(isStats?' fc-module-active':''));
-    const top=el('div','fc-module-top');top.append(el('span','fc-kicker',`Module ${m.code}`),el('span','fc-status',isStats?'Study guides available':'Syllabus overview'));
+    const guide=module.topics.find(topic=>topic.id===module.id+'.study-guide'&&topic.notes);
+    const hasGuides=isStats||Boolean(guide)||module.topics.some(topic=>topic.lecture);
+    const top=el('div','fc-module-top');top.append(el('span','fc-kicker',`Module ${m.code}`),el('span','fc-status',hasGuides?'Study guides available':'Syllabus overview'));
     box.append(top,el('h3',null,m.name),el('p',null,m.description));
     const facts=el('dl','fc-module-facts');fact(facts,'Professor',m.professors.join(', '));fact(facts,'Credits / cycle',`${m.cfu} CFU · cycle ${m.cycle}`);
     if(m.teachingStart&&m.teachingEnd)fact(facts,'Teaching period',`${formatDay(m.teachingStart,{day:'numeric',month:'short'})} – ${formatDay(m.teachingEnd,{day:'numeric',month:'short',year:'numeric'})}`);
     box.appendChild(facts);
-    if(!isStats&&!module.topics.some(t=>t.lecture))box.appendChild(el('p','fc-example-label','Interactive Econometrics guides are awaiting course materials. The syllabus topics and official course information are available below.'));
     const details=el('details','fc-module-details');details.appendChild(el('summary',null,'Topics, assessment & textbooks'));
     const list=el('ul');for(const topic of module.topics)list.appendChild(el('li',null,topic.title));details.appendChild(list);
     details.append(el('h4',null,'Assessment'),el('p',null,m.assessment));
@@ -183,7 +187,11 @@
     const resources=el('div','fc-module-resources');
     resources.appendChild(link('Official module page →',m.officialUrl,'fc-utility-link',true));
     if(isStats)resources.appendChild(link('Open the study workspace →','fund-statistics.html','fc-utility-link'));
-    else resources.appendChild(ctx.pageLink('View syllabus topics →',{tab:'topics'},'fc-utility-link','#module-'+module.id));
+    else {
+      if(guide)resources.appendChild(ctx.pageLink('Open Econometrics study guide →',{tab:'topics',topic:guide.id},'fc-utility-link'));
+      if(module.questions.length||module.flashcards.length)resources.appendChild(ctx.pageLink('Practise Econometrics →',{tab:'practice',practiceModule:module.id},'fc-utility-link'));
+      resources.appendChild(ctx.pageLink('View syllabus topics →',{tab:'topics'},'fc-utility-link','#module-'+module.id));
+    }
     box.appendChild(resources);return box;
   }
   function render(panel,tab,ctx){
