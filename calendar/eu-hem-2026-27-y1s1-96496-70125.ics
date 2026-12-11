@@ -784,54 +784,58 @@ LOCATION:AULA EMILIO PASQUINI · Piano Primo · VIA Zamboni 32 - Bologna
 DESCRIPTION:Elisabetta De Cao\nSource: official UniBo timetable
 END:VEVENT
 BEGIN:VEVENT
-UID:exam-96499--2026%2012%2017--11%2000--laboratorio%20informatico--practic
- al--2026%2012%2002--2026%2012%2013------@eu-hem-student-hub
+UID:exam-96499--2026%2012%2017--11%2000--v%20irnerio%2046%20laboratorio%20i
+ nformatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem-student
+ -hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
+DTSTAMP:20261211T000743Z
+LAST-MODIFIED:20261211T000743Z
 DTSTART;TZID=Europe/Rome:20261217T110000
 DTEND;TZID=Europe/Rome:20261217T130000
 SUMMARY:Exam: Fundamentals of Econometrics
-LOCATION:Laboratorio informatico
+LOCATION:v. Irnerio 46\, Laboratorio informatico
 DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
  s: 2026-12-13\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
  ce: official UniBo exam dates
 END:VEVENT
 BEGIN:VEVENT
-UID:registration-96499--2026%2012%2017--11%2000--laboratorio%20informatico-
- -practical--2026%2012%2002--2026%2012%2013------@eu-hem-student-hub
+UID:registration-96499--2026%2012%2017--11%2000--v%20irnerio%2046%20laborat
+ orio%20informatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem
+ -student-hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
+DTSTAMP:20261211T000743Z
+LAST-MODIFIED:20261211T000743Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last day to register: Fundamentals of Econometrics
 DESCRIPTION:Exam on 2026-12-17 at 11:00. Register on AlmaEsami.
 END:VEVENT
 BEGIN:VEVENT
-UID:exam-96499--2026%2012%2017--12%2015--laboratorio%20informatico--practic
- al--2026%2012%2002--2026%2012%2013------@eu-hem-student-hub
+UID:exam-96499--2026%2012%2017--12%2030--v%20irnerio%2046%20laboratorio%20i
+ nformatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem-student
+ -hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20261217T121500
-DTEND;TZID=Europe/Rome:20261217T141500
+DTSTAMP:20261211T000743Z
+LAST-MODIFIED:20261211T000743Z
+DTSTART;TZID=Europe/Rome:20261217T123000
+DTEND;TZID=Europe/Rome:20261217T143000
 SUMMARY:Exam: Fundamentals of Econometrics
-LOCATION:Laboratorio informatico
+LOCATION:v. Irnerio 46\, Laboratorio informatico
 DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
  s: 2026-12-13\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
  ce: official UniBo exam dates
 END:VEVENT
 BEGIN:VEVENT
-UID:registration-96499--2026%2012%2017--12%2015--laboratorio%20informatico-
- -practical--2026%2012%2002--2026%2012%2013------@eu-hem-student-hub
+UID:registration-96499--2026%2012%2017--12%2030--v%20irnerio%2046%20laborat
+ orio%20informatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem
+ -student-hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
+DTSTAMP:20261211T000743Z
+LAST-MODIFIED:20261211T000743Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last day to register: Fundamentals of Econometrics
-DESCRIPTION:Exam on 2026-12-17 at 12:15. Register on AlmaEsami.
+DESCRIPTION:Exam on 2026-12-17 at 12:30. Register on AlmaEsami.
 END:VEVENT
 BEGIN:VEVENT
 UID:exam-87428--2026%2012%2022--09%2000--lab%20g%20e%20lab%20t%20v%20ranzan
