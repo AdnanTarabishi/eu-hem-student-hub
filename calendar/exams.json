@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-14T05:03:44.762Z",
+  "verifiedAt": "2026-12-14T22:34:33.165Z",
   "records": [
     {
       "codes": [
@@ -80,8 +80,8 @@
       "dateKey": "2026-12-17",
       "time": "11:00",
       "names": [
-        "Fundamentals Of Quantitative Methods In Health And Healthcare (I.C.)",
-        "Fundamentals Of Econometrics"
+        "Fundamentals Of Econometrics",
+        "Fundamentals Of Quantitative Methods In Health And Healthcare (I.C.)"
       ],
       "teachers": [
         "De Cao Elisabetta"
@@ -89,7 +89,7 @@
       "type": "Practical",
       "place": "v. Irnerio 46, Laboratorio informatico",
       "registrationOpens": "2026-12-02",
-      "registrationCloses": "2026-12-13",
+      "registrationCloses": "2026-12-15",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -124,8 +124,8 @@
       "dateKey": "2026-12-17",
       "time": "12:30",
       "names": [
-        "Fundamentals Of Quantitative Methods In Health And Healthcare (I.C.)",
-        "Fundamentals Of Econometrics"
+        "Fundamentals Of Econometrics",
+        "Fundamentals Of Quantitative Methods In Health And Healthcare (I.C.)"
       ],
       "teachers": [
         "De Cao Elisabetta"
@@ -133,7 +133,7 @@
       "type": "Practical",
       "place": "v. Irnerio 46, Laboratorio informatico",
       "registrationOpens": "2026-12-02",
-      "registrationCloses": "2026-12-13",
+      "registrationCloses": "2026-12-15",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -156,7 +156,7 @@
       "type": "Practical",
       "place": "Laboratorio informatico, v. Irnerio 46",
       "registrationOpens": "2026-12-02",
-      "registrationCloses": "2026-12-13",
+      "registrationCloses": "2026-12-15",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -177,7 +177,7 @@
       "type": "Practical",
       "place": "Laboratorio informatico, v. Irnerio 46",
       "registrationOpens": "2026-12-02",
-      "registrationCloses": "2026-12-13",
+      "registrationCloses": "2026-12-15",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -200,7 +200,7 @@
       "type": "Practical",
       "place": "laboratorio informatico, v. Irnerio 46",
       "registrationOpens": "2026-12-02",
-      "registrationCloses": "2026-12-13",
+      "registrationCloses": "2026-12-15",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -221,7 +221,7 @@
       "type": "Practical",
       "place": "laboratorio informatico, v. Irnerio 46",
       "registrationOpens": "2026-12-02",
-      "registrationCloses": "2026-12-13",
+      "registrationCloses": "2026-12-15",
       "duration": "",
       "notes": "",
       "endTime": "",
@@ -282,7 +282,7 @@
         "Verzulli Rossella"
       ],
       "type": "Written",
-      "place": "Aula 22 Scaravilli",
+      "place": "classroom M2 piazza Porta San Donato 1",
       "registrationOpens": "2026-10-12",
       "registrationCloses": "2026-12-13",
       "duration": "",
@@ -303,7 +303,7 @@
         "Verzulli Rossella"
       ],
       "type": "Written",
-      "place": "Aula 22 Scaravilli",
+      "place": "classroom M2 piazza Porta San Donato 1",
       "registrationOpens": "2026-10-12",
       "registrationCloses": "2026-12-13",
       "duration": "",

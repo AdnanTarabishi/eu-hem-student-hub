@@ -1036,78 +1036,80 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:exam-96499--2026%2012%2017--11%2000--v%20irnerio%2046%20laboratorio%20i
- nformatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem-student
+ nformatico--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
  -hub
 SEQUENCE:0
-DTSTAMP:20261211T000743Z
-LAST-MODIFIED:20261211T000743Z
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
 DTSTART;TZID=Europe/Rome:20261217T110000
 DTEND;TZID=Europe/Rome:20261217T130000
 SUMMARY:Exam: Fundamentals of Econometrics
 LOCATION:v. Irnerio 46\, Laboratorio informatico
 DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2026-12-13\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
+ s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
  ce: official UniBo exam dates
 END:VEVENT
 BEGIN:VEVENT
 UID:registration-96499--2026%2012%2017--11%2000--v%20irnerio%2046%20laborat
- orio%20informatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem
+ orio%20informatico--practical--2026%2012%2002--2026%2012%2015------@eu-hem
  -student-hub
 SEQUENCE:0
-DTSTAMP:20261211T000743Z
-LAST-MODIFIED:20261211T000743Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Last day to register: Fundamentals of Econometrics
 DESCRIPTION:Exam on 2026-12-17 at 11:00. Register on AlmaEsami.
 END:VEVENT
 BEGIN:VEVENT
 UID:exam-96499--2026%2012%2017--12%2030--v%20irnerio%2046%20laboratorio%20i
- nformatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem-student
+ nformatico--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
  -hub
 SEQUENCE:0
-DTSTAMP:20261211T000743Z
-LAST-MODIFIED:20261211T000743Z
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
 DTSTART;TZID=Europe/Rome:20261217T123000
 DTEND;TZID=Europe/Rome:20261217T143000
 SUMMARY:Exam: Fundamentals of Econometrics
 LOCATION:v. Irnerio 46\, Laboratorio informatico
 DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2026-12-13\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
+ s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
  ce: official UniBo exam dates
 END:VEVENT
 BEGIN:VEVENT
 UID:registration-96499--2026%2012%2017--12%2030--v%20irnerio%2046%20laborat
- orio%20informatico--practical--2026%2012%2002--2026%2012%2013------@eu-hem
+ orio%20informatico--practical--2026%2012%2002--2026%2012%2015------@eu-hem
  -student-hub
 SEQUENCE:0
-DTSTAMP:20261211T000743Z
-LAST-MODIFIED:20261211T000743Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
 SUMMARY:Last day to register: Fundamentals of Econometrics
 DESCRIPTION:Exam on 2026-12-17 at 12:30. Register on AlmaEsami.
 END:VEVENT
 BEGIN:VEVENT
-UID:exam-c8393--2026%2012%2018--14%2000--aula%2022%20scaravilli--written--2
- 026%2010%2012--2026%2012%2013------@eu-hem-student-hub
+UID:exam-c8393--2026%2012%2018--14%2000--classroom%20m2%20piazza%20porta%20
+ san%20donato%201--written--2026%2010%2012--2026%2012%2013------@eu-hem-stu
+ dent-hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
 DTSTART;TZID=Europe/Rome:20261218T140000
 DTEND;TZID=Europe/Rome:20261218T160000
 SUMMARY:Exam: Health Systems
-LOCATION:Aula 22 Scaravilli
+LOCATION:classroom M2 piazza Porta San Donato 1
 DESCRIPTION:Type: Written\nTeacher: Verzulli Rossella\nRegistration closes:
   2026-12-13\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource
  : official UniBo exam dates
 END:VEVENT
 BEGIN:VEVENT
-UID:registration-c8393--2026%2012%2018--14%2000--aula%2022%20scaravilli--wr
- itten--2026%2010%2012--2026%2012%2013------@eu-hem-student-hub
+UID:registration-c8393--2026%2012%2018--14%2000--classroom%20m2%20piazza%20
+ porta%20san%20donato%201--written--2026%2010%2012--2026%2012%2013------@eu
+ -hem-student-hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Last day to register: Health Systems
