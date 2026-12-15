@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-14T22:34:33.165Z",
+  "verifiedAt": "2026-12-15T16:47:20.016Z",
   "records": [
     {
       "codes": [
@@ -260,8 +260,8 @@
       "teachers": [
         "Iorio Daniela"
       ],
-      "type": "Oral",
-      "place": "TBA",
+      "type": "Scritto e orale",
+      "place": "aula 12 Scaravilli",
       "registrationOpens": "2026-12-03",
       "registrationCloses": "2026-12-14",
       "duration": "",
