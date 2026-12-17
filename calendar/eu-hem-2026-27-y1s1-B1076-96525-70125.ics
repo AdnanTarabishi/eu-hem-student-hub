@@ -72,6 +72,320 @@ DESCRIPTION:Register in Studielink and pay the fee. The payment deadline ma
  fficial pages.
 END:VEVENT
 BEGIN:VEVENT
+UID:exam-b1076--2026%2010%2027--09%2000----pass%20fail%20recording---------
+ -@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261028T010533Z
+LAST-MODIFIED:20261028T010533Z
+DTSTART;TZID=Europe/Rome:20261027T090000
+SUMMARY:Pass/Fail recording: Introduction to Economics
+LOCATION:
+DESCRIPTION:No final examination. This is an administrative Pass/Fail recor
+ ding session\, not a timed exam.\nComplete the required enrolment separate
+ ly. Saving this reminder does not register you.\nEnrol in the lecturer's V
+ irtuale course. The lecturer specified a Tuesday-midnight deadline\, but t
+ he shared email does not identify the calendar date\; confirm it from the 
+ original message.\nEnrol in the class named 'Esame Introduction to Economi
+ cs (Crash Course)' created by the lecturer so that the Pass/Fail evaluatio
+ n and corresponding credits can be recorded.\nThe lecturer confirmed no fi
+ nal exam\, but did not explicitly guarantee automatic Pass for everyone. U
+ niBo lists 3 CFU\; the programme handbook treats optional crash courses se
+ parately from the 120 ECTS degree requirement.\nSource: lecturer notice. N
+ o official booking window is inferred.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-32626--2026%2012%2017--14%2000--laboratorio%20informatico%20v%20ir
+ nerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
+ -hub
+SEQUENCE:0
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Exam: Econometrics
+LOCATION:Laboratorio informatico\, v. Irnerio 46
+DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
+ s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
+ ce: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-32626--2026%2012%2017--14%2000--laboratorio%20informatico%
+ 20v%20irnerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem
+ -student-hub
+SEQUENCE:0
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Last day to register: Econometrics
+DESCRIPTION:Exam on 2026-12-17 at 14:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-32626--2026%2012%2017--15%2015--laboratorio%20informatico%20v%20ir
+ nerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
+ -hub
+SEQUENCE:0
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
+DTSTART;TZID=Europe/Rome:20261217T151500
+DTEND;TZID=Europe/Rome:20261217T171500
+SUMMARY:Exam: Econometrics
+LOCATION:laboratorio informatico\, v. Irnerio 46
+DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
+ s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
+ ce: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-32626--2026%2012%2017--15%2015--laboratorio%20informatico%
+ 20v%20irnerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem
+ -student-hub
+SEQUENCE:0
+DTSTAMP:20261214T223436Z
+LAST-MODIFIED:20261214T223436Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Last day to register: Econometrics
+DESCRIPTION:Exam on 2026-12-17 at 15:15. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-87428--2026%2012%2022--09%2000--lab%20g%20e%20lab%20t%20v%20ranzan
+ i%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20lab%20t%
+ 20v%20ranzani%201@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261116T202739Z
+LAST-MODIFIED:20261116T202739Z
+DTSTART;TZID=Europe/Rome:20261222T090000
+DTEND;TZID=Europe/Rome:20261222T110000
+SUMMARY:Exam: Fundamentals in Healthcare Management
+LOCATION:lab G e lab T v. Ranzani 1
+DESCRIPTION:Type: Written\nTeacher: Ciabuschi Francesco\nRegistration close
+ s: 2026-12-18\nNotes: lab G e lab T. v. Ranzani 1\nEnd time is an estimate
+  (2 h). Register on AlmaEsami.\nSource: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-87428--2026%2012%2022--09%2000--lab%20g%20e%20lab%20t%20v%
+ 20ranzani%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20
+ lab%20t%20v%20ranzani%201@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261116T202739Z
+LAST-MODIFIED:20261116T202739Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Last day to register: Fundamentals in Healthcare Management
+DESCRIPTION:Exam on 2026-12-22 at 09:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-87428--2026%2012%2022--10%2030--lab%20g%20e%20lab%20t%20v%20ranzan
+ i%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20lab%20t%
+ 20v%20ranzani%201@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261116T202739Z
+LAST-MODIFIED:20261116T202739Z
+DTSTART;TZID=Europe/Rome:20261222T103000
+DTEND;TZID=Europe/Rome:20261222T123000
+SUMMARY:Exam: Fundamentals in Healthcare Management
+LOCATION:lab G e lab T v. Ranzani 1
+DESCRIPTION:Type: Written\nTeacher: Ciabuschi Francesco\nRegistration close
+ s: 2026-12-18\nNotes: lab G e lab T. v. Ranzani 1\nEnd time is an estimate
+  (2 h). Register on AlmaEsami.\nSource: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-87428--2026%2012%2022--10%2030--lab%20g%20e%20lab%20t%20v%
+ 20ranzani%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20
+ lab%20t%20v%20ranzani%201@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261116T202739Z
+LAST-MODIFIED:20261116T202739Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Last day to register: Fundamentals in Healthcare Management
+DESCRIPTION:Exam on 2026-12-22 at 10:30. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-70125--2027%2001%2009--09%2000--take%20home%20exam--written--2026%
+ 2012%2025--2027%2001%2005------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261118T215511Z
+LAST-MODIFIED:20261118T215511Z
+DTSTART;TZID=Europe/Rome:20270109T090000
+DTEND;TZID=Europe/Rome:20270109T110000
+SUMMARY:Exam: International Law and Health
+LOCATION:take home exam
+DESCRIPTION:Type: Written\nTeacher: Den Exter Andre Pieter\nRegistration cl
+ oses: 2027-01-05\nEnd time is an estimate (2 h). Register on AlmaEsami.\nS
+ ource: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-70125--2027%2001%2009--09%2000--take%20home%20exam--writte
+ n--2026%2012%2025--2027%2001%2005------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261118T215511Z
+LAST-MODIFIED:20261118T215511Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Last day to register: International Law and Health
+DESCRIPTION:Exam on 2027-01-09 at 09:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-87428--2027%2001%2013--13%2000--lab%20t%20accesso%20via%20ranzani%
+ 201--written--2027%2001%2001--2027%2001%2009------lab%20t%20accesso%20via%
+ 20ranzani%201@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;TZID=Europe/Rome:20270113T130000
+DTEND;TZID=Europe/Rome:20270113T150000
+SUMMARY:Exam: Fundamentals in Healthcare Management
+LOCATION:LAB T (accesso Via Ranzani\, 1)
+DESCRIPTION:Type: Written\nTeacher: Ciabuschi Francesco\nRegistration close
+ s: 2027-01-09\nNotes: LAB T (accesso Via Ranzani\, 1)\nEnd time is an esti
+ mate (2 h). Register on AlmaEsami.\nSource: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-87428--2027%2001%2013--13%2000--lab%20t%20accesso%20via%20
+ ranzani%201--written--2027%2001%2001--2027%2001%2009------lab%20t%20access
+ o%20via%20ranzani%201@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Last day to register: Fundamentals in Healthcare Management
+DESCRIPTION:Exam on 2027-01-13 at 13:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-74948--2027%2001%2014--09%2000--aula%202%20v%20del%20guasto%203--w
+ ritten--2026%2012%2030--2027%2001%2010------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;TZID=Europe/Rome:20270114T090000
+DTEND;TZID=Europe/Rome:20270114T110000
+SUMMARY:Exam: Statistics for Healthcare
+LOCATION:aula 2\, v. Del Guasto 3
+DESCRIPTION:Type: Written\nTeacher: Forster Martin\nRegistration closes: 20
+ 27-01-10\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: o
+ fficial UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-74948--2027%2001%2014--09%2000--aula%202%20v%20del%20guast
+ o%203--written--2026%2012%2030--2027%2001%2010------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Last day to register: Statistics for Healthcare
+DESCRIPTION:Exam on 2027-01-14 at 09:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-96500--2027%2001%2020--13%2000--191%20wp01%20a11%20aula%2011--writ
+ ten--2027%2001%2006--2027%2001%2017------the%20exam%20will%20take%20place%
+ 20at%20a%20scaravilli%20square%20n%201%202@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;TZID=Europe/Rome:20270120T130000
+DTEND;TZID=Europe/Rome:20270120T150000
+SUMMARY:Exam: Our Right to Health: Needs\, Resources and Society
+LOCATION:191_WP01_A11 - AULA 11
+DESCRIPTION:Type: Written\nTeacher: Frischhut Markus\nRegistration closes: 
+ 2027-01-17\nNotes: The exam will take place at A. Scaravilli Square\, n.1-
+ 2\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: official
+  UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-96500--2027%2001%2020--13%2000--191%20wp01%20a11%20aula%20
+ 11--written--2027%2001%2006--2027%2001%2017------the%20exam%20will%20take%
+ 20place%20at%20a%20scaravilli%20square%20n%201%202@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Last day to register: Our Right to Health: Needs\, Resources and So
+ ciety
+DESCRIPTION:Exam on 2027-01-20 at 13:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-79060--2027%2001%2022--09%2000--aula%203%20scaravilli--written--20
+ 27%2001%2007--2027%2001%2018------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;TZID=Europe/Rome:20270122T090000
+DTEND;TZID=Europe/Rome:20270122T110000
+SUMMARY:Exam: Fundamentals in Health Economics
+LOCATION:Aula 3 Scaravilli
+DESCRIPTION:Type: Written\nTeacher: Fabbri Daniele\nRegistration closes: 20
+ 27-01-18\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: o
+ fficial UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-79060--2027%2001%2022--09%2000--aula%203%20scaravilli--wri
+ tten--2027%2001%2007--2027%2001%2018------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Last day to register: Fundamentals in Health Economics
+DESCRIPTION:Exam on 2027-01-22 at 09:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-32626--2027%2001%2029--13%2030--lab%20inf%20b%20accesso%20da%20via
+ %20zamboni%2034--practical--2027%2001%2014--2027%2001%2025------@eu-hem-st
+ udent-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;TZID=Europe/Rome:20270129T133000
+DTEND;TZID=Europe/Rome:20270129T153000
+SUMMARY:Exam: Econometrics
+LOCATION:Lab Inf. B (Accesso da Via Zamboni\, 34)
+DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
+ s: 2027-01-25\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
+ ce: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-32626--2027%2001%2029--13%2030--lab%20inf%20b%20accesso%20
+ da%20via%20zamboni%2034--practical--2027%2001%2014--2027%2001%2025------@e
+ u-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261021T040300Z
+LAST-MODIFIED:20261021T040300Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Last day to register: Econometrics
+DESCRIPTION:Exam on 2027-01-29 at 13:30. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
+UID:exam-70125--2027%2002%2006--09%2000--take%20home%20exam--written--2027%
+ 2001%2022--2027%2002%2002------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261118T215511Z
+LAST-MODIFIED:20261118T215511Z
+DTSTART;TZID=Europe/Rome:20270206T090000
+DTEND;TZID=Europe/Rome:20270206T110000
+SUMMARY:Exam: International Law and Health
+LOCATION:take home exam
+DESCRIPTION:Type: Written\nTeacher: Den Exter Andre Pieter\nRegistration cl
+ oses: 2027-02-02\nEnd time is an estimate (2 h). Register on AlmaEsami.\nS
+ ource: official UniBo exam dates
+END:VEVENT
+BEGIN:VEVENT
+UID:registration-70125--2027%2002%2006--09%2000--take%20home%20exam--writte
+ n--2027%2001%2022--2027%2002%2002------@eu-hem-student-hub
+SEQUENCE:0
+DTSTAMP:20261118T215511Z
+LAST-MODIFIED:20261118T215511Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Last day to register: International Law and Health
+DESCRIPTION:Exam on 2027-02-06 at 09:00. Register on AlmaEsami.
+END:VEVENT
+BEGIN:VEVENT
 UID:class-2026-000-388568-I-B1076-2026-09-07T13-00-00@eu-hem-student-hub
 SEQUENCE:1
 DTSTAMP:20261021T040300Z
@@ -816,319 +1130,5 @@ DTEND;TZID=Europe/Rome:20261214T140000
 SUMMARY:Econometrics
 LOCATION:AULA S. GIACOMO · Piano Terra · Via San Giacomo\, 3 - Bologna
 DESCRIPTION:Elisabetta De Cao\nSource: official UniBo timetable
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-b1076--2026%2010%2027--09%2000----pass%20fail%20recording---------
- -@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261028T010533Z
-LAST-MODIFIED:20261028T010533Z
-DTSTART;TZID=Europe/Rome:20261027T090000
-SUMMARY:Pass/Fail recording: Introduction to Economics
-LOCATION:
-DESCRIPTION:No final examination. This is an administrative Pass/Fail recor
- ding session\, not a timed exam.\nComplete the required enrolment separate
- ly. Saving this reminder does not register you.\nEnrol in the lecturer's V
- irtuale course. The lecturer specified a Tuesday-midnight deadline\, but t
- he shared email does not identify the calendar date\; confirm it from the 
- original message.\nEnrol in the class named 'Esame Introduction to Economi
- cs (Crash Course)' created by the lecturer so that the Pass/Fail evaluatio
- n and corresponding credits can be recorded.\nThe lecturer confirmed no fi
- nal exam\, but did not explicitly guarantee automatic Pass for everyone. U
- niBo lists 3 CFU\; the programme handbook treats optional crash courses se
- parately from the 120 ECTS degree requirement.\nSource: lecturer notice. N
- o official booking window is inferred.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-32626--2026%2012%2017--14%2000--laboratorio%20informatico%20v%20ir
- nerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
- -hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;TZID=Europe/Rome:20261217T140000
-DTEND;TZID=Europe/Rome:20261217T160000
-SUMMARY:Exam: Econometrics
-LOCATION:Laboratorio informatico\, v. Irnerio 46
-DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
- ce: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-32626--2026%2012%2017--14%2000--laboratorio%20informatico%
- 20v%20irnerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem
- -student-hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Last day to register: Econometrics
-DESCRIPTION:Exam on 2026-12-17 at 14:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-32626--2026%2012%2017--15%2015--laboratorio%20informatico%20v%20ir
- nerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
- -hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;TZID=Europe/Rome:20261217T151500
-DTEND;TZID=Europe/Rome:20261217T171500
-SUMMARY:Exam: Econometrics
-LOCATION:laboratorio informatico\, v. Irnerio 46
-DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
- ce: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-32626--2026%2012%2017--15%2015--laboratorio%20informatico%
- 20v%20irnerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem
- -student-hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Last day to register: Econometrics
-DESCRIPTION:Exam on 2026-12-17 at 15:15. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-87428--2026%2012%2022--09%2000--lab%20g%20e%20lab%20t%20v%20ranzan
- i%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20lab%20t%
- 20v%20ranzani%201@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261116T202739Z
-LAST-MODIFIED:20261116T202739Z
-DTSTART;TZID=Europe/Rome:20261222T090000
-DTEND;TZID=Europe/Rome:20261222T110000
-SUMMARY:Exam: Fundamentals in Healthcare Management
-LOCATION:lab G e lab T v. Ranzani 1
-DESCRIPTION:Type: Written\nTeacher: Ciabuschi Francesco\nRegistration close
- s: 2026-12-18\nNotes: lab G e lab T. v. Ranzani 1\nEnd time is an estimate
-  (2 h). Register on AlmaEsami.\nSource: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-87428--2026%2012%2022--09%2000--lab%20g%20e%20lab%20t%20v%
- 20ranzani%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20
- lab%20t%20v%20ranzani%201@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261116T202739Z
-LAST-MODIFIED:20261116T202739Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Last day to register: Fundamentals in Healthcare Management
-DESCRIPTION:Exam on 2026-12-22 at 09:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-87428--2026%2012%2022--10%2030--lab%20g%20e%20lab%20t%20v%20ranzan
- i%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20lab%20t%
- 20v%20ranzani%201@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261116T202739Z
-LAST-MODIFIED:20261116T202739Z
-DTSTART;TZID=Europe/Rome:20261222T103000
-DTEND;TZID=Europe/Rome:20261222T123000
-SUMMARY:Exam: Fundamentals in Healthcare Management
-LOCATION:lab G e lab T v. Ranzani 1
-DESCRIPTION:Type: Written\nTeacher: Ciabuschi Francesco\nRegistration close
- s: 2026-12-18\nNotes: lab G e lab T. v. Ranzani 1\nEnd time is an estimate
-  (2 h). Register on AlmaEsami.\nSource: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-87428--2026%2012%2022--10%2030--lab%20g%20e%20lab%20t%20v%
- 20ranzani%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20
- lab%20t%20v%20ranzani%201@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261116T202739Z
-LAST-MODIFIED:20261116T202739Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Last day to register: Fundamentals in Healthcare Management
-DESCRIPTION:Exam on 2026-12-22 at 10:30. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-70125--2027%2001%2009--09%2000--take%20home%20exam--written--2026%
- 2012%2025--2027%2001%2005------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261118T215511Z
-LAST-MODIFIED:20261118T215511Z
-DTSTART;TZID=Europe/Rome:20270109T090000
-DTEND;TZID=Europe/Rome:20270109T110000
-SUMMARY:Exam: International Law and Health
-LOCATION:take home exam
-DESCRIPTION:Type: Written\nTeacher: Den Exter Andre Pieter\nRegistration cl
- oses: 2027-01-05\nEnd time is an estimate (2 h). Register on AlmaEsami.\nS
- ource: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-70125--2027%2001%2009--09%2000--take%20home%20exam--writte
- n--2026%2012%2025--2027%2001%2005------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261118T215511Z
-LAST-MODIFIED:20261118T215511Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Last day to register: International Law and Health
-DESCRIPTION:Exam on 2027-01-09 at 09:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-87428--2027%2001%2013--13%2000--lab%20t%20accesso%20via%20ranzani%
- 201--written--2027%2001%2001--2027%2001%2009------lab%20t%20accesso%20via%
- 20ranzani%201@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20270113T130000
-DTEND;TZID=Europe/Rome:20270113T150000
-SUMMARY:Exam: Fundamentals in Healthcare Management
-LOCATION:LAB T (accesso Via Ranzani\, 1)
-DESCRIPTION:Type: Written\nTeacher: Ciabuschi Francesco\nRegistration close
- s: 2027-01-09\nNotes: LAB T (accesso Via Ranzani\, 1)\nEnd time is an esti
- mate (2 h). Register on AlmaEsami.\nSource: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-87428--2027%2001%2013--13%2000--lab%20t%20accesso%20via%20
- ranzani%201--written--2027%2001%2001--2027%2001%2009------lab%20t%20access
- o%20via%20ranzani%201@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-SUMMARY:Last day to register: Fundamentals in Healthcare Management
-DESCRIPTION:Exam on 2027-01-13 at 13:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-74948--2027%2001%2014--09%2000--aula%202%20v%20del%20guasto%203--w
- ritten--2026%2012%2030--2027%2001%2010------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20270114T090000
-DTEND;TZID=Europe/Rome:20270114T110000
-SUMMARY:Exam: Statistics for Healthcare
-LOCATION:aula 2\, v. Del Guasto 3
-DESCRIPTION:Type: Written\nTeacher: Forster Martin\nRegistration closes: 20
- 27-01-10\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: o
- fficial UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-74948--2027%2001%2014--09%2000--aula%202%20v%20del%20guast
- o%203--written--2026%2012%2030--2027%2001%2010------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:Last day to register: Statistics for Healthcare
-DESCRIPTION:Exam on 2027-01-14 at 09:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-96500--2027%2001%2020--13%2000--191%20wp01%20a11%20aula%2011--writ
- ten--2027%2001%2006--2027%2001%2017------the%20exam%20will%20take%20place%
- 20at%20a%20scaravilli%20square%20n%201%202@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20270120T130000
-DTEND;TZID=Europe/Rome:20270120T150000
-SUMMARY:Exam: Our Right to Health: Needs\, Resources and Society
-LOCATION:191_WP01_A11 - AULA 11
-DESCRIPTION:Type: Written\nTeacher: Frischhut Markus\nRegistration closes: 
- 2027-01-17\nNotes: The exam will take place at A. Scaravilli Square\, n.1-
- 2\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: official
-  UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-96500--2027%2001%2020--13%2000--191%20wp01%20a11%20aula%20
- 11--written--2027%2001%2006--2027%2001%2017------the%20exam%20will%20take%
- 20place%20at%20a%20scaravilli%20square%20n%201%202@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Last day to register: Our Right to Health: Needs\, Resources and So
- ciety
-DESCRIPTION:Exam on 2027-01-20 at 13:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-79060--2027%2001%2022--09%2000--aula%203%20scaravilli--written--20
- 27%2001%2007--2027%2001%2018------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20270122T090000
-DTEND;TZID=Europe/Rome:20270122T110000
-SUMMARY:Exam: Fundamentals in Health Economics
-LOCATION:Aula 3 Scaravilli
-DESCRIPTION:Type: Written\nTeacher: Fabbri Daniele\nRegistration closes: 20
- 27-01-18\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: o
- fficial UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-79060--2027%2001%2022--09%2000--aula%203%20scaravilli--wri
- tten--2027%2001%2007--2027%2001%2018------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Last day to register: Fundamentals in Health Economics
-DESCRIPTION:Exam on 2027-01-22 at 09:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-32626--2027%2001%2029--13%2030--lab%20inf%20b%20accesso%20da%20via
- %20zamboni%2034--practical--2027%2001%2014--2027%2001%2025------@eu-hem-st
- udent-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20270129T133000
-DTEND;TZID=Europe/Rome:20270129T153000
-SUMMARY:Exam: Econometrics
-LOCATION:Lab Inf. B (Accesso da Via Zamboni\, 34)
-DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2027-01-25\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
- ce: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-32626--2027%2001%2029--13%2030--lab%20inf%20b%20accesso%20
- da%20via%20zamboni%2034--practical--2027%2001%2014--2027%2001%2025------@e
- u-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-SUMMARY:Last day to register: Econometrics
-DESCRIPTION:Exam on 2027-01-29 at 13:30. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-70125--2027%2002%2006--09%2000--take%20home%20exam--written--2027%
- 2001%2022--2027%2002%2002------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261118T215511Z
-LAST-MODIFIED:20261118T215511Z
-DTSTART;TZID=Europe/Rome:20270206T090000
-DTEND;TZID=Europe/Rome:20270206T110000
-SUMMARY:Exam: International Law and Health
-LOCATION:take home exam
-DESCRIPTION:Type: Written\nTeacher: Den Exter Andre Pieter\nRegistration cl
- oses: 2027-02-02\nEnd time is an estimate (2 h). Register on AlmaEsami.\nS
- ource: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-70125--2027%2002%2006--09%2000--take%20home%20exam--writte
- n--2027%2001%2022--2027%2002%2002------@eu-hem-student-hub
-SEQUENCE:0
-DTSTAMP:20261118T215511Z
-LAST-MODIFIED:20261118T215511Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-SUMMARY:Last day to register: International Law and Health
-DESCRIPTION:Exam on 2027-02-06 at 09:00. Register on AlmaEsami.
 END:VEVENT
 END:VCALENDAR
