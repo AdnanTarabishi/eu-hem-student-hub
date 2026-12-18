@@ -841,60 +841,6 @@ DESCRIPTION:No final examination. This is an administrative Pass/Fail recor
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:exam-32626--2026%2012%2017--14%2000--laboratorio%20informatico%20v%20ir
- nerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
- -hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;TZID=Europe/Rome:20261217T140000
-DTEND;TZID=Europe/Rome:20261217T160000
-SUMMARY:Exam: Econometrics
-LOCATION:Laboratorio informatico\, v. Irnerio 46
-DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
- ce: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-32626--2026%2012%2017--14%2000--laboratorio%20informatico%
- 20v%20irnerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem
- -student-hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Last day to register: Econometrics
-DESCRIPTION:Exam on 2026-12-17 at 14:00. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
-UID:exam-32626--2026%2012%2017--15%2015--laboratorio%20informatico%20v%20ir
- nerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem-student
- -hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;TZID=Europe/Rome:20261217T151500
-DTEND;TZID=Europe/Rome:20261217T171500
-SUMMARY:Exam: Econometrics
-LOCATION:laboratorio informatico\, v. Irnerio 46
-DESCRIPTION:Type: Practical\nTeacher: De Cao Elisabetta\nRegistration close
- s: 2026-12-15\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSour
- ce: official UniBo exam dates
-END:VEVENT
-BEGIN:VEVENT
-UID:registration-32626--2026%2012%2017--15%2015--laboratorio%20informatico%
- 20v%20irnerio%2046--practical--2026%2012%2002--2026%2012%2015------@eu-hem
- -student-hub
-SEQUENCE:0
-DTSTAMP:20261214T223436Z
-LAST-MODIFIED:20261214T223436Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Last day to register: Econometrics
-DESCRIPTION:Exam on 2026-12-17 at 15:15. Register on AlmaEsami.
-END:VEVENT
-BEGIN:VEVENT
 UID:exam-87428--2026%2012%2022--09%2000--lab%20g%20e%20lab%20t%20v%20ranzan
  i%201--written--2026%2012%2007--2026%2012%2018------lab%20g%20e%20lab%20t%
  20v%20ranzani%201@eu-hem-student-hub
