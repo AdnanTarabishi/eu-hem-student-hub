@@ -1,12 +1,12 @@
 {
   "version": 1,
   "cohort": "2026-27",
-  "checkedAt": "2026-12-19T01:16:01.981Z",
+  "checkedAt": "2026-12-19T06:18:36.882Z",
   "timetable": {
     "ok": true,
     "source": "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/timetable/@@orario_reale_json?anno=1&start=2026-09-01&end=2026-12-31&calendar_view=",
-    "checkedAt": "2026-12-19T01:16:01.981Z",
-    "verifiedAt": "2026-12-19T01:16:01.981Z",
+    "checkedAt": "2026-12-19T06:18:36.882Z",
+    "verifiedAt": "2026-12-19T06:18:36.882Z",
     "sourceType": "official",
     "recordCount": 118,
     "error": ""
@@ -14,10 +14,10 @@
   "exams": {
     "ok": true,
     "source": "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates",
-    "checkedAt": "2026-12-19T01:16:01.981Z",
-    "verifiedAt": "2026-12-19T01:16:01.981Z",
+    "checkedAt": "2026-12-19T06:18:36.882Z",
+    "verifiedAt": "2026-12-19T06:18:36.882Z",
     "sourceType": "official",
-    "recordCount": 46,
+    "recordCount": 42,
     "error": ""
   }
 }
