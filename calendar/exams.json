@@ -7,31 +7,8 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-19T23:53:16.263Z",
+  "verifiedAt": "2026-12-20T04:56:38.964Z",
   "records": [
-    {
-      "codes": [
-        "96526",
-        "79076"
-      ],
-      "dateKey": "2026-12-19",
-      "time": "09:00",
-      "names": [
-        "Economics Of The Biopharmaceutical Industry",
-        "Law And Economics Of Pharmaceutical Markets (I.C.)"
-      ],
-      "teachers": [
-        "Fabbri Daniele"
-      ],
-      "type": "Written",
-      "place": "AULA 2 Scaravilli",
-      "registrationOpens": "2026-12-04",
-      "registrationCloses": "2026-12-15",
-      "duration": "",
-      "notes": "",
-      "endTime": "",
-      "assessmentCode": "79076"
-    },
     {
       "codes": [
         "97177",
