@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-21T15:12:52.462Z",
+  "verifiedAt": "2026-12-21T22:37:57.593Z",
   "records": [
     {
       "codes": [
@@ -803,6 +803,48 @@
       "notes": "",
       "endTime": "",
       "assessmentCode": "79516"
+    },
+    {
+      "codes": [
+        "96562"
+      ],
+      "dateKey": "2027-05-27",
+      "time": "09:00",
+      "names": [
+        "Planning And Evaluation Of Health Policy"
+      ],
+      "teachers": [
+        "Mazzocchi Mario"
+      ],
+      "type": "Written",
+      "place": "Room Scaravilli 12",
+      "registrationOpens": "2027-01-29",
+      "registrationCloses": "2027-05-18",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "96562"
+    },
+    {
+      "codes": [
+        "70139"
+      ],
+      "dateKey": "2027-05-27",
+      "time": "09:00",
+      "names": [
+        "Planning And Evaluation Of Health Promotion Programs"
+      ],
+      "teachers": [
+        "Mazzocchi Mario"
+      ],
+      "type": "Written",
+      "place": "Room Scaravilli 12",
+      "registrationOpens": "2027-01-29",
+      "registrationCloses": "2027-05-18",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "70139"
     },
     {
       "codes": [
