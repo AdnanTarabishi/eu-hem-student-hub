@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2026-12-29T23:34:51.104Z",
+  "verifiedAt": "2026-12-30T06:19:11.951Z",
   "records": [
     {
       "codes": [
@@ -589,6 +589,27 @@
       "notes": "",
       "endTime": "",
       "assessmentCode": "70125"
+    },
+    {
+      "codes": [
+        "79067"
+      ],
+      "dateKey": "2027-04-01",
+      "time": "15:00",
+      "names": [
+        "Regulation In Healthcare Markets"
+      ],
+      "teachers": [
+        "Lippi Bruni Matteo"
+      ],
+      "type": "Written",
+      "place": "Aula 2 Scaravilli",
+      "registrationOpens": "2027-03-17",
+      "registrationCloses": "2027-03-29",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "79067"
     },
     {
       "codes": [
