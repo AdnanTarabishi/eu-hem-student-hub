@@ -7,7 +7,7 @@
     "https://corsi.unibo.it/2cycle/euHealthEconomicsManagement/exam-dates?b_start:int=20"
   ],
   "sourceType": "official",
-  "verifiedAt": "2027-01-01T00:31:10.542Z",
+  "verifiedAt": "2027-01-01T08:14:46.532Z",
   "records": [
     {
       "codes": [
@@ -816,6 +816,48 @@
       "place": "WPTE _037 Aula 2",
       "registrationOpens": "2027-05-24",
       "registrationCloses": "2027-06-04",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "90078"
+    },
+    {
+      "codes": [
+        "81863"
+      ],
+      "dateKey": "2027-06-29",
+      "time": "11:00",
+      "names": [
+        "Health Services Research"
+      ],
+      "teachers": [
+        "Fiorentini Gianluca"
+      ],
+      "type": "Written",
+      "place": "Aula 2, Piazza Scaravilli",
+      "registrationOpens": "2027-06-14",
+      "registrationCloses": "2027-06-25",
+      "duration": "",
+      "notes": "",
+      "endTime": "",
+      "assessmentCode": "81863"
+    },
+    {
+      "codes": [
+        "90078"
+      ],
+      "dateKey": "2027-06-29",
+      "time": "11:00",
+      "names": [
+        "The Economics Of Healthcare Organization (I.C.)"
+      ],
+      "teachers": [
+        "Fiorentini Gianluca"
+      ],
+      "type": "Written",
+      "place": "Aula 2, Piazza Scaravilli",
+      "registrationOpens": "2027-06-14",
+      "registrationCloses": "2027-06-25",
       "duration": "",
       "notes": "",
       "endTime": "",
