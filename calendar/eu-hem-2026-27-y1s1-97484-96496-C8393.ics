@@ -1006,33 +1006,33 @@ SUMMARY:Last day to register: Health Systems
 DESCRIPTION:Exam on 2027-01-14 at 11:00. Register on AlmaEsami.
 END:VEVENT
 BEGIN:VEVENT
-UID:exam-96500--2027%2001%2020--13%2000--191%20wp01%20a11%20aula%2011--writ
- ten--2027%2001%2006--2027%2001%2017------the%20exam%20will%20take%20place%
- 20at%20a%20scaravilli%20square%20n%201%202@eu-hem-student-hub
+UID:exam-96500--2027%2001%2020--10%2000--lab%20g%20t--written--2027%2001%20
+ 06--2027%2001%2017------the%20exam%20will%20take%20place%20at%20camillo%20
+ ranzani%20street%20n%201@eu-hem-student-hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
-DTSTART;TZID=Europe/Rome:20270120T130000
-DTEND;TZID=Europe/Rome:20270120T150000
+DTSTAMP:20270101T003113Z
+LAST-MODIFIED:20270101T003113Z
+DTSTART;TZID=Europe/Rome:20270120T100000
+DTEND;TZID=Europe/Rome:20270120T120000
 SUMMARY:Exam: Our Right to Health: Needs\, Resources and Society
-LOCATION:191_WP01_A11 - AULA 11
+LOCATION:lab. G+T
 DESCRIPTION:Type: Written\nTeacher: Frischhut Markus\nRegistration closes: 
- 2027-01-17\nNotes: The exam will take place at A. Scaravilli Square\, n.1-
- 2\nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: official
-  UniBo exam dates
+ 2027-01-17\nNotes: The exam will take place at Camillo Ranzani Street n.1\
+ nEnd time is an estimate (2 h). Register on AlmaEsami.\nSource: official U
+ niBo exam dates
 END:VEVENT
 BEGIN:VEVENT
-UID:registration-96500--2027%2001%2020--13%2000--191%20wp01%20a11%20aula%20
- 11--written--2027%2001%2006--2027%2001%2017------the%20exam%20will%20take%
- 20place%20at%20a%20scaravilli%20square%20n%201%202@eu-hem-student-hub
+UID:registration-96500--2027%2001%2020--10%2000--lab%20g%20t--written--2027
+ %2001%2006--2027%2001%2017------the%20exam%20will%20take%20place%20at%20ca
+ millo%20ranzani%20street%20n%201@eu-hem-student-hub
 SEQUENCE:0
-DTSTAMP:20261021T040300Z
-LAST-MODIFIED:20261021T040300Z
+DTSTAMP:20270101T003113Z
+LAST-MODIFIED:20270101T003113Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Last day to register: Our Right to Health: Needs\, Resources and So
  ciety
-DESCRIPTION:Exam on 2027-01-20 at 13:00. Register on AlmaEsami.
+DESCRIPTION:Exam on 2027-01-20 at 10:00. Register on AlmaEsami.
 END:VEVENT
 BEGIN:VEVENT
 UID:exam-79060--2027%2001%2022--09%2000--aula%203%20scaravilli--written--20
